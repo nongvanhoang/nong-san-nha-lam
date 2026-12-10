@@ -140,6 +140,15 @@ file PDF gốc hay tên/địa chỉ của 3 thành viên kia lên bất kỳ đ
   thật khớp chủ đề không rồi dựng bằng `content/video/make_process_video.py`. Nếu chủ đề không có
   clip thật nào khớp (thường gặp ở bài công thức/cách dùng), nói rõ là chỉ có ảnh, không tự dựng/bịa
   video giả — đây là giới hạn thật của kho tư liệu, không phải lỗi.
+- **Video mạng xã hội dựng bằng `content/video/dung_video_v2.py` (chủ duyệt 2026-12-10)**: video dọc
+  ngắn mới (TikTok/Reels/Shorts/FB) dùng công cụ bản 2 này, không dùng `make_process_video.py` nữa
+  (công cụ cũ chỉ còn cho video ngang trên web hoặc bản có giọng đọc/phụ đề tiếng Anh). Mỗi video là 1 file
+  `content/video/configs_v2/<slug>.json`; mẫu đã duyệt: `cam-chin-cay-v2.json`. Chuẩn: 8–10 cảnh KHÁC
+  NHAU, mỗi cảnh ~2 giây (tự khớp nhịp nhạc), mở đầu bằng cảnh cận đẹp nhất + câu móc to; chữ nổi
+  (phông Be Vietnam Pro trong `content/video/fonts/`), mỗi câu ≤ 8 chữ, 1 từ khoá `*đánh dấu sao*`
+  thành màu cam; đặt chữ `"y": 0.2` (trên) hoặc `0.6`, tránh che chủ thể và không xuống đáy khung (nút
+  TikTok che); không phụ đề tiếng Anh ở bản tiếng Việt; thẻ cuối có nút Zalo. Chữ chỉ dùng thông tin đã
+  xác minh. Danh sách cảnh cần quay thêm cho chủ vườn: `content/video/DANH_SACH_CANH_QUAY.md`.
 - **Giọng đọc AI + phụ đề tiếng Anh (từ 2026-09-03, tuỳ chọn)**: `make_process_video.py` hỗ trợ thêm
   giọng đọc AI tiếng Việt (Edge-TTS, miễn phí — không vi phạm quy tắc "không gọi API trả phí" ở
   dưới) và phụ đề tiếng Anh chèn cứng, dùng khi bài hướng tới LinkedIn/Instagram/TikTok/YouTube quốc
@@ -295,7 +304,7 @@ thật `data/customers.csv`/`data/expenses.csv` suýt bị lộ vì quên thêm 
 
 ## Nhắc đăng bài đều đặn 3 ngày/lần (từ 2026-09-22)
 
-**Chỉ là hệ thống NHẮC, không tự động đăng** — đúng luật cứng "không tự động đăng bài" bên dưới.
+**Chỉ là hệ thống NHẮC** (dùng cho Zalo + các kênh chưa nối). Từ 06/12/2026 đã có máy TỰ ĐĂNG riêng cho YouTube/Instagram/TikTok — xem mục "Tự đăng" trong "Giới hạn đã thống nhất" bên dưới.
 Windows Task Scheduler (`NongSanNhaLam_SocialReminder`, chạy local trên máy, KHÔNG phải cloud
 routine — cloud routine không đọc được file/Python local) cứ mỗi 3 ngày (9h sáng) tự chạy
 `scripts/remind_social_post.bat` → gọi `scripts/next_social_post.py` → lấy đúng bài tiếp theo trong
@@ -346,8 +355,15 @@ bằng `schtasks /delete /tn NongSanNhaLam_SocialReminder /f`.
 
 ## Giới hạn đã thống nhất với người dùng
 
-- KHÔNG tự động đăng bài lên Facebook/Zalo/Shopee/TikTok Shop (rủi ro vi phạm điều khoản chống bot +
-  cần API key trả phí). Nội dung tạo ra để người dùng tự copy-paste đăng tay.
+- **Tự đăng (đổi 06/12/2026, chủ kênh chọn "tự đăng, không cần duyệt")**: máy `C:UsersAdminTongQuandang_baidang_thoc.js`
+  (tác vụ `TongQuan_DangBaiTHOC` 07:15/09:10/20:10, nhật ký `dang_thoc.log`) tự đăng **YouTube** (cổng chính thức
+  Google, khóa `khoa/yt_thoc.json`) + **Instagram/TikTok** (qua tài khoản Buffer riêng của Thế Hưng, `khoa/bf_*_thoc.json`).
+  Nguồn bài = `content/dang_da_kenh/<gói>/NN_MMDD_slug/{noi-dung.txt, video.mp4}` (dòng 2 phải có "dd/mm/yyyy · gợi ý đăng HH:MM",
+  các mục `===== Instagram =====`, `===== TikTok =====`, `===== YouTube Shorts =====` có TIÊU ĐỀ:/MÔ TẢ:). Đăng xong tự tích
+  ô IG/TikTok/YouTube trên bảng Notion 30 ngày. CHỈ dùng cổng chính thức/Buffer — **vẫn KHÔNG** dùng bot trình duyệt giả người
+  bấm, **vẫn KHÔNG** tự đăng Zalo (Zalo cá nhân không có cổng), Shopee/TikTok Shop (gian hàng) vẫn làm tay.
+- Facebook: chưa có Fanpage (link profile.php?id=61593265823967 có thể là trang cá nhân — API không đăng được lên trang cá nhân).
+  Có Fanpage thì nối vào cùng tài khoản Buffer Thế Hưng (còn 1 chỗ trống) rồi thêm vào dang_thoc.js.
 - KHÔNG gọi API AI trả phí bên ngoài (không có tích hợp OpenAI/Anthropic API riêng trong scripts).
 - Website đã deploy qua GitHub Pages (repo public `nongvanhoang/nong-san-nha-lam`, thư mục `docs/`).
   Mỗi lần push lên nhánh `main`, GitHub tự cập nhật trang sau vài phút.

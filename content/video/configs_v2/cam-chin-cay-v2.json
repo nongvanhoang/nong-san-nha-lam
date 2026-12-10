@@ -1,0 +1,34 @@
+{
+  "slug": "cam-chin-cay-v2",
+  "nhac": {"file": "content/video/music/warm-acoustic-music.mp3", "start": 6, "volume": 0.6},
+  "tieng_goc": 0.15,
+  "co_chu_moc": 96,
+  "co_chu": 74,
+  "canh": [
+    {"file": "Cam Đường Canh/cam-duongcanh-quarienglai-05.mp4", "start": 2, "dai": 2.6,
+     "chu": ["Cam Đường Canh", "*chín cây* là thế này"], "y": 0.2},
+    {"file": "Cam Đường Canh/cam-duongcanh-quarienglai-01.mp4", "start": 1, "dai": 2.0,
+     "chu": ["Bổ đôi: *căng mọng*"], "y": 0.2},
+    {"file": "Cam Đường Canh/cam-duongcanh-quarienglai-06.mp4", "start": 0.3, "dai": 1.8,
+     "chu": ["Chỉ hái khi *chín trên cây*"], "y": 0.62},
+    {"file": "Cam Đường Canh/cam-duongcanh-thuonghieu-01.mp4", "start": 8, "dai": 2.4,
+     "chu": ["Hái *từng quả*", "giữ cả cuống lá"], "y": 0.22},
+    {"file": "Cam Đường Canh/cam-duongcanh-quarienglai-08.mp4", "start": 10, "dai": 2.2,
+     "chu": ["Vườn dưới chân núi *Vũ Lăng*"], "y": 0.62},
+    {"file": "Cam Đường Canh/cam-duongcanh-thuhoach-03.mp4", "start": 0.5, "dai": 2.0},
+    {"file": "Cam Đường Canh/cam-duongcanh-quarienglai-03.mp4", "start": 4, "dai": 1.8},
+    {"file": "Cam Đường Canh/cam-duongcanh-vanchuyen-02.mp4", "start": 9, "dai": 2.2,
+     "chu": ["Đóng thùng *ngay tại vườn*"], "y": 0.22},
+    {"file": "Cam Đường Canh/cam-duongcanh-vanchuyen-04.mp4", "start": 1, "dai": 2.0,
+     "chu": ["Thùng *5kg* và *10kg*"], "y": 0.2},
+    {"file": "Cam Đường Canh/cam-duongcanh-chandung-01.mp4", "start": 0.5, "dai": 2.4,
+     "chu": ["Từ vườn nhà", "*đến tay bạn*"], "y": 0.2}
+  ],
+  "the_cuoi": {
+    "dai": 3.6,
+    "nen": {"file": "Cam Đường Canh/cam-duongcanh-quarienglai-01.mp4", "start": 5},
+    "dong_lon": ["Cam Đường Canh", "*Thế Hưng Organic*"],
+    "dong_nho": ["VietGAP · thùng 5kg / 10kg"],
+    "nut": "Đặt trước: Zalo 0979 502 000"
+  }
+}

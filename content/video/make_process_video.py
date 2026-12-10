@@ -47,6 +47,15 @@ WIDTH, HEIGHT, FPS = 1080, 1920, 30
 FONT_BOLD = "C:/Windows/Fonts/cambriab.ttf"  # chữ tiếng Việt (chính) — đúng bộ nhận diện thương hiệu
 FONT_REG = "C:/Windows/Fonts/cambriab.ttf"
 FONT_ITALIC = "C:/Windows/Fonts/cambriai.ttf"  # phụ đề tiếng Anh (phụ) — nghiêng để phân biệt với chữ chính
+# Kiểu chữ "noi_bat" (thêm 2026-12-06, bật bằng "kieu_chu": "noi_bat" trong config).
+# Theo 4 nguyên tắc dựng video ngắn: bộ 4 màu cố định (xanh thương hiệu + cam lấy từ
+# chính quả Cam Đường Canh + kem + đen), mỗi cảnh 1 cụm chữ ngắn, 1 TỪ KHOÁ đổi màu
+# + đổi phông (đánh dấu trong text bằng *dấu sao*), câu đầu tiên là câu móc chữ to hơn.
+MAU_NEN = "0x2F5233@0.86"   # xanh thương hiệu (giống thẻ kết thúc), thay dải đen
+MAU_CHU = "0xFFF8E7"        # kem ấm, thay trắng tinh
+MAU_NHAN = "0xF59A23"       # cam sáng — màu quả cam chín trong cảnh quay
+FONT_NHAN = "C:/Windows/Fonts/cambriaz.ttf"  # Cambria đậm nghiêng — phông "đặc biệt" cho từ khoá
+MOC_PHONG_TO = 1.35         # câu móc (caption đầu tiên) to hơn 35%
 LOGO = HERE / "logo-thoc-tron.png"  # logo THOC tròn nền trong suốt (đổi thương hiệu 2026-10-19)
 WATERMARK_SIZE = 110  # logo nhỏ góc trên phải suốt phần quy trình — tắt bằng "watermark": false trong config
 
@@ -99,6 +108,20 @@ def esc_filter_path(p):
 # cách đúng là tắt hẳn cú pháp mở rộng bằng `expansion=none` trên MỌI
 # drawtext dùng textfile= (xem 4 chỗ dùng trong file này), giữ % thật trong
 # chữ mà không cần escape gì cả.
+
+
+def tach_tu_nhan(text):
+    """'Cam *chín cây* mới hái' -> [('Cam ', False), ('chín cây', True), (' mới hái', False)].
+    Không có dấu * -> 1 đoạn thường. Chỉ hỗ trợ chữ 1 dòng (caption hiện tại đều 1 dòng)."""
+    parts = re.split(r"\*([^*]+)\*", text)
+    return [(p, i % 2 == 1) for i, p in enumerate(parts) if p]
+
+
+def do_rong(s, font_path, size):
+    """Đo bề rộng chữ (px) bằng cùng file phông ffmpeg dùng — để xếp các đoạn chữ
+    khác màu nối tiếp nhau trên 1 dòng, căn giữa cả dòng."""
+    from PIL import ImageFont
+    return ImageFont.truetype(font_path, size).getlength(s)
 
 
 def to_posix(p):
@@ -567,6 +590,7 @@ def build_video(config):
     slug = config["slug"]
     clips = config["clips"]
     captions = config.get("captions", [])
+    noi_bat = config.get("kieu_chu") == "noi_bat"
     narration_cfg = config.get("narration")
     music_cfg = config.get("music")
     end_card_lines = config.get("end_card_text", "Nhắn Zalo để đặt hàng").split("\n")
@@ -697,25 +721,61 @@ def build_video(config):
                 )
                 enable = f"enable='between(t,{start_abs},{end_abs})'"
 
-                # Dòng chữ tiếng Việt (chính) — dải dưới cùng, như cũ.
-                txt_file = tmp / f"cap{i}.txt"
-                txt_file.write_text(cap["text"], encoding="utf-8")
-                stage += 1
-                box_out = f"s{stage}"
-                filter_lines.append(
-                    f"[{cur}]drawbox=x=0:y={HEIGHT-L['band']}:w={WIDTH}:h={L['band']}:"
-                    f"color=black@0.55:t=fill:{enable}[{box_out}]"
-                )
-                cur = box_out
-                stage += 1
-                text_out = f"s{stage}"
-                filter_lines.append(
-                    f"[{cur}]drawtext=fontfile='{esc_filter_path(FONT_BOLD)}':expansion=none:"
-                    f"textfile='{esc_filter_path(txt_file)}':fontcolor=white:fontsize={L['font']}:"
-                    f"line_spacing=8:x=(w-text_w)/2:y={HEIGHT-L['text_dy']}:"
-                    f"alpha='{fade_alpha}':{enable}[{text_out}]"
-                )
-                cur = text_out
+                if noi_bat and "\n" not in cap["text"]:
+                    # Kiểu "noi_bat": dải xanh thương hiệu, chữ kem, từ khoá *...* màu cam
+                    # nghiêng; caption đầu = câu móc chữ to. Các đoạn chữ vẽ nối tiếp nhau.
+                    size = int(L["font"] * (MOC_PHONG_TO if i == 0 else 1))
+                    doan = tach_tu_nhan(cap["text"])
+                    rong = [do_rong(t, FONT_NHAN if nhan else FONT_BOLD, size) for t, nhan in doan]
+                    tong = sum(rong)
+                    if tong > WIDTH - 60:  # quá rộng -> thu nhỏ cho vừa khung
+                        size = int(size * (WIDTH - 60) / tong)
+                        rong = [do_rong(t, FONT_NHAN if nhan else FONT_BOLD, size) for t, nhan in doan]
+                        tong = sum(rong)
+                    band_h = L["band"] + (60 if i == 0 else 0)
+                    stage += 1
+                    box_out = f"s{stage}"
+                    filter_lines.append(
+                        f"[{cur}]drawbox=x=0:y={HEIGHT-band_h}:w={WIDTH}:h={band_h}:"
+                        f"color={MAU_NEN}:t=fill:{enable}[{box_out}]"
+                    )
+                    cur = box_out
+                    x = (WIDTH - tong) / 2
+                    y = HEIGHT - L["text_dy"] - (30 if i == 0 else 0)
+                    for j, ((t, nhan), w_) in enumerate(zip(doan, rong)):
+                        f_ = tmp / f"cap{i}_{j}.txt"
+                        f_.write_text(t, encoding="utf-8")
+                        stage += 1
+                        out_ = f"s{stage}"
+                        filter_lines.append(
+                            f"[{cur}]drawtext=fontfile='{esc_filter_path(FONT_NHAN if nhan else FONT_BOLD)}':"
+                            f"expansion=none:textfile='{esc_filter_path(f_)}':"
+                            f"fontcolor={MAU_NHAN if nhan else MAU_CHU}:fontsize={size}:"
+                            f"x={x:.1f}:y={y}:alpha='{fade_alpha}':{enable}[{out_}]"
+                        )
+                        cur = out_
+                        x += w_
+                else:
+                    band_h = L['band']
+                    # Dòng chữ tiếng Việt (chính) — dải dưới cùng, như cũ.
+                    txt_file = tmp / f"cap{i}.txt"
+                    txt_file.write_text(cap["text"].replace("*", ""), encoding="utf-8")
+                    stage += 1
+                    box_out = f"s{stage}"
+                    filter_lines.append(
+                        f"[{cur}]drawbox=x=0:y={HEIGHT-L['band']}:w={WIDTH}:h={L['band']}:"
+                        f"color=black@0.55:t=fill:{enable}[{box_out}]"
+                    )
+                    cur = box_out
+                    stage += 1
+                    text_out = f"s{stage}"
+                    filter_lines.append(
+                        f"[{cur}]drawtext=fontfile='{esc_filter_path(FONT_BOLD)}':expansion=none:"
+                        f"textfile='{esc_filter_path(txt_file)}':fontcolor=white:fontsize={L['font']}:"
+                        f"line_spacing=8:x=(w-text_w)/2:y={HEIGHT-L['text_dy']}:"
+                        f"alpha='{fade_alpha}':{enable}[{text_out}]"
+                    )
+                    cur = text_out
 
                 # Phụ đề tiếng Anh (phụ, tuỳ chọn) — dải ngay phía trên, chữ
                 # nhỏ hơn + nghiêng để rõ đây là bản dịch, không phải chữ chính.
@@ -723,7 +783,7 @@ def build_video(config):
                 if text_en:
                     en_txt_file = tmp / f"cap{i}_en.txt"
                     en_txt_file.write_text(text_en, encoding="utf-8")
-                    en_band_y = HEIGHT - L['band'] - L['en_band']
+                    en_band_y = HEIGHT - band_h - L['en_band']
                     stage += 1
                     en_box_out = f"s{stage}"
                     filter_lines.append(
