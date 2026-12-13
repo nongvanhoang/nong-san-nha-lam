@@ -5,7 +5,7 @@
 - **Thương hiệu mới: THOC — Hợp tác xã Thế Hưng Organic** (EN: The Hung Organic Cooperative). Người dùng
   chọn **đổi hẳn**, KHÔNG giữ "Nông Sản Nhà Làm". Trên web/bài viết dùng "Thế Hưng Organic"; tên pháp lý
   đầy đủ "Hợp tác xã Thế Hưng Organic" ở footer, JSON-LD, nhãn, hồ sơ. Trụ sở: Thôn Liên Lạc, xã Vũ Lăng,
-  Lạng Sơn · GĐ Hà Quang Chiến · mã số HTX: CHƯA có. Đây cũng là chủ thể OCOP (thay "công ty cô chú").
+  Lạng Sơn · GĐ Hà Quang Chiến · mã số HTX: 4900951365 (có từ bao bì 12/2026). Đây cũng là chủ thể OCOP (thay "công ty cô chú").
 - Tài liệu gốc ở `Tài Liệu Công Ty/` (đã gitignore — có danh sách thành viên + vốn góp, KHÔNG đưa lên đâu
   công khai). Logo web: `docs/assets/logo-thoc-mark.png` (+ `logo-thoc.jpg` bản đầy đủ), cắt từ logo gốc.
 - **Chứng nhận hữu cơ**: người dùng báo 2026-10-19 là CÓ, nhưng Claude CHƯA thấy giấy (số, đơn vị cấp,
@@ -60,6 +60,16 @@
 - Túi sắn dây 5kg/10kg đã thêm vào `data/products.json`, `price_vnd: null` — CHƯA đăng lên web/sàn đến
   khi người dùng báo giá.
 
+- **ATTP + KIỂM NGHIỆM SẮN DÂY (2026-12-13)**: Giấy chứng nhận cơ sở đủ điều kiện ATTP số 98/2026/GCNATTP-SCT,
+  Sở Công Thương Lạng Sơn cấp 26/11/2026, hiệu lực đến 26/11/2029, loại hình sản xuất tinh bột sắn dây (chủ cơ sở ghi
+  trên giấy: Bà Nông Thị Hương). Phiếu kiểm nghiệm 519.26/PKN-KHSS, Viện KH Sự sống ĐH Nông Lâm Thái Nguyên (VILAS 603),
+  30/11/2026: ẩm 12,34% · tinh bột 78,38 g/100g · tro 0,18 · Pb 0,189 mg/kg · Coliforms/E. coli 0 · Cypermethrin KPH.
+  Phiếu cấm trích MỘT PHẦN khi chưa được Viện đồng ý → web chép ĐỦ 12 chỉ tiêu + đăng nguyên PDF
+  (`docs/assets/giay-to/`). Mục #giay-to (VI) / #documents (EN) trên trang Sắn Dây (sửa tay HTML). Bản tự công bố
+  01/2026/THOC. **Mã số HTX: 4900951365** (đã có, in trên bao bì mới) — ở chân trang mọi trang + taxID trong JSON-LD.
+  Bao bì mới (hộp 500g/1kg, túi 2/5/10kg) tên **"Tinh bột sắn dây Thế Hưng Bắc Sơn"**, ảnh ở `Tài Liệu Công Ty/`
+  (chưa đưa lên web). Số liệu lệch cần chủ shop chốt: tờ câu chuyện "1,2 tấn củ → 200kg" vs hộp "12 tấn → 1.500kg".
+
 # (Tên cũ: Nông Sản Nhà Làm)
 
 **Hệ thống vận hành doanh nghiệp 1 người**: `HE_THONG_VAN_HANH_1_NGUOI.md` (từ 2026-10-01) — file
@@ -106,8 +116,8 @@ nói với khách trong nước và làm nền tảng xin thêm giấy tờ sau 
 tươi ngay. Nếu khách nước ngoài hỏi mua cam, trả lời rõ ràng là hiện chỉ giao trong nước.
 
 **Chứng nhận thật đã có**: Cam Đường Canh — VietGAP (xem chi tiết ở mục Sản phẩm trên). **Tinh Bột
-Sắn Dây — CHƯA có chứng nhận chính thức nào** (không phải VietGAP, không ATTP/HACCP). Không tự thêm/
-gợi ý chứng nhận cho Tinh Bột Sắn Dây. Với Tinh Bột Sắn Dây, định vị trung thực là "gia đình sản
+Sắn Dây — CÓ ATTP từ 26/11/2026** (xem mục ATTP + KIỂM NGHIỆM ở đầu file); KHÔNG có HACCP/ISO 22000/
+hữu cơ — không tự thêm các chứng nhận đó. Với Tinh Bột Sắn Dây, định vị trung thực là "gia đình sản
 xuất nhỏ, thủ công" (small-batch, family-made) — đây là điểm mạnh marketing hợp lệ, không cần
 chứng nhận giả.
 
@@ -214,9 +224,8 @@ file PDF gốc hay tên/địa chỉ của 3 thành viên kia lên bất kỳ đ
 - **Shopee/TikTok Shop: đã quyết định mở (2026-07-05), chỉ cho Tinh Bột Sắn Dây.** Không đưa Cam
   Đường Canh lên sàn (trái tươi bán theo thùng 5-10kg, khó đáp ứng SLA giao hàng/đổi trả của sàn,
   phí sàn ăn vào biên lợi nhuận mỏng của mặt hàng theo mùa). Chi tiết ở `KE_HOACH_BAN_HANG.md`.
-- **B2B/sàn xuất khẩu (Alibaba, sàn giao dịch nông sản...): chưa mở.** Lý do: Tinh Bột Sắn Dây chưa
-  có chứng nhận ATTP/HACCP, Cam Đường Canh chưa có giấy kiểm dịch thực vật để xuất khẩu trái tươi.
-  Ưu tiên xin ATTP cho Tinh Bột Sắn Dây trước khi tính đến B2B/xuất khẩu.
+- **B2B/sàn xuất khẩu (Alibaba, sàn giao dịch nông sản...): chưa mở.** Cập nhật 13/12/2026: sắn dây ĐÃ có
+  ATTP + phiếu kiểm nghiệm (chưa HACCP); Cam Đường Canh chưa có giấy kiểm dịch thực vật để xuất khẩu trái tươi.
 
 ## Chào hàng Nhóm E cá nhân hoá + nội dung gian hàng Shopee/TikTok Shop (từ 2026-09-28)
 

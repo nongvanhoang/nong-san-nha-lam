@@ -546,3 +546,14 @@ section{padding-block:clamp(64px,9vw,112px)}
   .spec th{padding-top:14px}
   .spec td{padding-bottom:14px}
 }
+
+/* Giấy tờ (ATTP + kiểm nghiệm) trên trang Sắn Dây */
+.cards.docs2{grid-template-columns:1fr 1fr;max-width:760px}
+a.card{text-decoration:none;color:inherit}
+.card .img.doc{aspect-ratio:auto;background:#fff;border-bottom:1px solid var(--line)}
+.card .img.doc img{height:auto;object-fit:contain}
+.labh{margin:clamp(32px,4vw,48px) 0 14px;font-size:1.25rem}
+.spec.lab{max-width:760px}
+.spec.lab small{display:block;color:var(--muted);font-size:13.5px}
+.labnote{color:var(--muted);font-size:14.5px;max-width:760px;margin-top:12px}
+@media (max-width:560px){.cards.docs2{grid-template-columns:1fr}}

@@ -6,15 +6,26 @@
     "short": "THOC",
     "address": "Thôn Liên Lạc, xã Vũ Lăng, tỉnh Lạng Sơn",
     "director": "Hà Quang Chiến",
-    "registration_no": "CẦN CẬP NHẬT"
+    "registration_no": "4900951365"
   },
-  "updated_at": "2026-10-19",
+  "updated_at": "2026-12-13",
   "products": [
     {
       "id": "tinh-bot-san-day",
       "name": "Tinh Bột Sắn Dây",
       "description": "Làm tại nhà, lọc thủ công và sấy bằng lò sấy chuyên dụng, không hoá chất, không chất tẩy trắng.",
       "season": "quanh_nam",
+      "certification": {
+        "type": "ATTP (cơ sở đủ điều kiện an toàn thực phẩm)",
+        "cert_number": "98/2026/GCNATTP-SCT",
+        "issued_by": "Sở Công Thương tỉnh Lạng Sơn",
+        "issued_date": "2026-11-26",
+        "valid_until": "2029-11-26",
+        "scope": "Sản xuất tinh bột sắn dây",
+        "self_declaration": "01/2026/THOC",
+        "lab_report": "519.26/PKN-KHSS, Viện Khoa học Sự sống - ĐH Nông Lâm Thái Nguyên (VILAS 603), 30/11/2026",
+        "files": ["docs/assets/giay-to/thoc-giay-chung-nhan-attp-98-2026.pdf", "docs/assets/giay-to/thoc-phieu-kiem-nghiem-519-26.pdf"]
+      },
       "variants": [
         {
           "unit": "kg",

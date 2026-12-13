@@ -120,7 +120,7 @@ FOOT = """
       <ul><li><b>Mua hàng</b></li><li><a href="dat-truoc.html">Đặt hàng</a></li><li><a href="giao-hang-doi-tra.html">Giao hàng &amp; đổi trả</a></li><li><a href="https://shopee.vn/shop/1700409288" target="_blank" rel="noopener">Shopee</a></li><li><a href="https://www.facebook.com/thehungorganic" target="_blank" rel="noopener">Facebook</a></li><li><a href="https://www.youtube.com/@thehungorganic" target="_blank" rel="noopener">YouTube</a></li><li><a href="https://www.linkedin.com/company/144201878/" target="_blank" rel="noopener">LinkedIn</a></li></ul>
       <ul><li><b>Tìm hiểu</b></li><li><a href="ve-chung-toi.html">Về chúng tôi</a></li><li><a href="cam-nang.html">Cẩm nang</a></li><li><a href="index.html#faq">Hỏi đáp</a></li></ul>
     </div>
-    <div class="legal"><p>© Hợp tác xã Thế Hưng Organic (THOC), Thôn Liên Lạc, xã Vũ Lăng, Lạng Sơn</p><a href="#main">Lên đầu trang ↑</a></div>
+    <div class="legal"><p>© Hợp tác xã Thế Hưng Organic (THOC), Thôn Liên Lạc, xã Vũ Lăng, Lạng Sơn · Mã số HTX 4900951365</p><a href="#main">Lên đầu trang ↑</a></div>
   </div>
 </footer>
 
@@ -223,7 +223,7 @@ def article_schema(f, title, desc, img):
 def faq_schema(qas):
     return ('<script type="application/ld+json">\n' + json.dumps({
         "@context": "https://schema.org", "@type": "FAQPage",
-        "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in qas]},
+        "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": __import__("re").sub(r"<[^>]+>", "", a)}} for q, a in qas]},
         ensure_ascii=False, indent=2) + "\n</script>\n")
 
 
@@ -375,7 +375,7 @@ def p_about():
     org = ('<script type="application/ld+json">\n' + json.dumps({
         "@context": "https://schema.org", "@type": "Organization", "name": "Hợp tác xã Thế Hưng Organic",
         "alternateName": ["THOC", "Thế Hưng Organic", "The Hung Organic Cooperative"], "url": SITE,
-        "logo": f"{SITE}assets/logo-thoc.jpg", "email": "hello@thehungorganic.com", "telephone": "+84979502000",
+        "logo": f"{SITE}assets/logo-thoc.jpg", "email": "hello@thehungorganic.com", "telephone": "+84979502000", "taxID": "4900951365",
         "address": {"@type": "PostalAddress", "streetAddress": "Thôn Liên Lạc", "addressLocality": "Xã Vũ Lăng",
                     "addressRegion": "Lạng Sơn", "addressCountry": "VN"},
         "sameAs": ["https://www.facebook.com/thehungorganic", "https://shopee.vn/shop/1700409288", "https://www.youtube.com/@thehungorganic", "https://www.linkedin.com/company/144201878/"]},
@@ -395,6 +395,9 @@ def p_about():
       <li>Ra lò là đóng túi.</li>
     </ol>
 
+    <h2>Sắn dây: cơ sở đủ điều kiện an toàn thực phẩm</h2>
+    <p>Cơ sở sản xuất Tinh Bột Sắn Dây của hợp tác xã có <strong>Giấy chứng nhận cơ sở đủ điều kiện an toàn thực phẩm số 98/2026/GCNATTP-SCT</strong>, do Sở Công Thương tỉnh Lạng Sơn cấp ngày 26/11/2026, hiệu lực đến 26/11/2029. Bột đã được Viện Khoa học Sự sống, Trường Đại học Nông Lâm Thái Nguyên kiểm nghiệm (phiếu số 519.26/PKN-KHSS, ngày 30/11/2026). Bản gốc hai giấy tờ và kết quả kiểm nghiệm xem ở <a href="san-day.html#giay-to">trang Tinh Bột Sắn Dây</a>.</p>
+
     <h2>Cam Đường Canh đạt VietGAP</h2>
     <p>Vườn cam của hợp tác xã đạt <strong>chứng nhận VietGAP số 112/CN-TĐC-TT-20-0012</strong>, theo tiêu chuẩn TCVN 11892-1:2017, do Công ty Cổ phần Khoa học và Công nghệ NATEK cấp ngày 23/12/2025, hiệu lực đến 22/12/2028. Giấy chứng nhận ghi tên cũ của hợp tác xã là <em>Hợp tác xã Cây Ăn Quả Nhung Giang</em> (đã đổi tên thành Hợp tác xã Thế Hưng Organic).</p>
     <p>Cam chỉ hái khi đã chín trên cây, mùa thu hoạch khoảng tháng 11 âm lịch đến tháng 1 năm sau. Ngoài mùa, nhà mình nhận đặt trước và báo khi có hàng.</p>
@@ -410,6 +413,7 @@ def p_about():
     <h2>Thông tin liên hệ</h2>
     <ul>
       <li><strong>Tên:</strong> Hợp tác xã Thế Hưng Organic (THOC)</li>
+      <li><strong>Mã số hợp tác xã:</strong> 4900951365</li>
       <li><strong>Trụ sở:</strong> Thôn Liên Lạc, xã Vũ Lăng, tỉnh Lạng Sơn</li>
       <li><strong>Nơi sản xuất sắn dây:</strong> Thôn Nam Hương, xã Vũ Lăng, tỉnh Lạng Sơn</li>
       <li><strong>Zalo / điện thoại:</strong> <a href="https://zalo.me/0979502000">0979 502 000</a></li>
@@ -596,7 +600,7 @@ def p_tet():
 SI_QA = [
     ("Giá sỉ bao nhiêu?", "Giá túi 5kg, 10kg và giá theo số lượng nhà mình báo khi bạn nhắn, tuỳ số lượng mỗi lần lấy và nơi giao."),
     ("Có gửi mẫu thử không?", "Có. Bạn có thể đặt túi 0,5kg (" + P05 + ") để thử trước khi lấy số lượng lớn."),
-    ("Bột có giấy tờ gì?", "Tinh Bột Sắn Dây hiện chưa có chứng nhận chất lượng chính thức (như VietGAP, ATTP). Vườn cam của hợp tác xã thì đã đạt VietGAP. Bạn có thể xem quy trình làm bột qua ảnh và video thật trên trang sản phẩm."),
+    ("Bột có giấy tờ gì?", "Có. Cơ sở làm bột có Giấy chứng nhận cơ sở đủ điều kiện an toàn thực phẩm số 98/2026/GCNATTP-SCT (Sở Công Thương Lạng Sơn cấp ngày 26/11/2026, hiệu lực đến 26/11/2029). Bột đã được Viện Khoa học Sự sống, Trường Đại học Nông Lâm Thái Nguyên kiểm nghiệm (phiếu số 519.26/PKN-KHSS, ngày 30/11/2026). Bản tự công bố sản phẩm số 01/2026/THOC. Xem bản gốc và đủ 12 chỉ tiêu kiểm nghiệm ở <a class=\"tlink\" href=\"san-day.html#giay-to\">trang Sắn Dây</a>. Vườn cam của hợp tác xã đạt VietGAP."),
     ("Có xuất khẩu không?", "Có nhận trao đổi với đối tác nước ngoài cho Tinh Bột Sắn Dây. Xem trang tiếng Anh hoặc email hello@thehungorganic.com."),
 ]
 
@@ -673,7 +677,7 @@ def p_about_en():
     <figure><img src="../assets/v2/vung-hoa-800.webp" alt="Kudzu fields below limestone mountains in Vu Lang" width="800" height="1000" loading="lazy"></figure>
     <p><strong>The Hung Organic Cooperative (THOC)</strong> is an agricultural cooperative in Vu Lang commune, in the limestone mountains of Bac Son, Lang Son province, northern Vietnam. Members grow and process two products: kudzu root starch and Canh mandarins.</p>
     <h2>Kudzu root starch</h2>
-    <p>Kudzu is grown on fields at the foot of the limestone mountains. The roots are washed, crushed, then <strong>filtered and settled by hand several times</strong> until the starch is clean and white. Since 2026 the cooperative dries the starch in a multi-tray drying oven instead of in the sun. No bleaching, no additives. The cooperative produces approximately 10 to 20 tonnes of starch per month. Kudzu root starch does not yet hold a formal food-safety certification.</p>
+    <p>Kudzu is grown on fields at the foot of the limestone mountains. The roots are washed, crushed, then <strong>filtered and settled by hand several times</strong> until the starch is clean and white. Since 2026 the cooperative dries the starch in a multi-tray drying oven instead of in the sun. No bleaching, no additives. The cooperative produces approximately 10 to 20 tonnes of starch per month. The starch facility holds <strong>Food Safety Eligibility Certificate No. 98/2026/GCNATTP-SCT</strong> (Lang Son Department of Industry and Trade, valid until 26 Nov 2029), and the starch has an independent laboratory test report (No. 519.26/PKN-KHSS). See both on the <a href="san-day.html#documents">Kudzu Root Starch page</a>.</p>
     <h2>Canh mandarins (VietGAP)</h2>
     <p>The cooperative's orchard holds <strong>VietGAP certificate no. 112/CN-TĐC-TT-20-0012</strong> (TCVN 11892-1:2017), issued by NATEK JSC on 23 Dec 2025 and valid until 22 Dec 2028, under the cooperative's former name. Mandarins are fresh fruit and are currently sold <strong>within Vietnam only</strong>.</p>
     <h2>Wholesale and export</h2>
@@ -681,6 +685,7 @@ def p_about_en():
     <h2>Contact</h2>
     <ul>
       <li>The Hung Organic Cooperative (THOC), Lien Lac village, Vu Lang commune, Lang Son, Vietnam</li>
+      <li>Cooperative registration no.: 4900951365</li>
       <li>Email: <a href="mailto:hello@thehungorganic.com">hello@thehungorganic.com</a></li>
       <li>WhatsApp: <a href="https://wa.me/84363589920">+84 363 589 920</a> · Zalo: 0979 502 000</li>
     </ul>
@@ -703,15 +708,17 @@ EXPORT_SPEC = [
     ("Minimum export order", "100 kg"),
     ("Origin", "Vu Lang commune, Lang Son province, Vietnam"),
     ("Producer", "The Hung Organic Cooperative (THOC)"),
-    ("Laboratory test report", "Being prepared; ask us for the current status"),
-    ("Certification", "No formal food-safety certification yet"),
+    ("Food safety certificate", "Food Safety Eligibility Certificate No. 98/2026/GCNATTP-SCT for the production facility, issued by the Lang Son Department of Industry and Trade on 26 Nov 2026, valid until 26 Nov 2029"),
+    ("Laboratory test report", "No. 519.26/PKN-KHSS, 30 Nov 2026, Institute of Life Sciences, Thai Nguyen University of Agriculture and Forestry (VILAS 603): moisture 12.34%; starch 78.38 g/100 g; total ash 0.18 g/100 g; lead (Pb) 0.189 mg/kg; coliforms 0 CFU/g; <em>E. coli</em> 0 CFU/g; cypermethrin not detected (LOD 10 µg/kg). Results apply to the sample tested. Full report: thehungorganic.com/en/san-day.html#documents"),
+    ("Product self-declaration", "No. 01/2026/THOC"),
+    ("Cooperative registration no.", "4900951365"),
     ("Price, lead time, shipping terms", "Quoted per order: tell us the destination country, volume and packaging"),
 ]
 EXPORT_QA = [
     ("Can you send a sample?", "Yes. We can send a small sample so you can check the starch before ordering. Tell us your country and we will confirm the courier and cost with you first."),
     ("What is the minimum order for export?", "100 kg. Smaller quantities are possible for samples and first trial orders; please ask."),
     ("How much can you supply?", "The cooperative produces approximately 10 to 20 tonnes of kudzu root starch per month."),
-    ("Do you have a laboratory test report or certificates?", "A laboratory test report is being prepared and we will share it with buyers on request. Kudzu root starch does not yet hold a formal food-safety certification such as HACCP. We will update this page as documents are issued."),
+    ("Do you have a laboratory test report or certificates?", "Yes. The production facility holds Food Safety Eligibility Certificate No. 98/2026/GCNATTP-SCT, issued by the Lang Son Department of Industry and Trade (valid until 26 Nov 2029). The starch was tested by the Institute of Life Sciences, Thai Nguyen University of Agriculture and Forestry, a VILAS-accredited laboratory (report No. 519.26/PKN-KHSS, 30 Nov 2026). Both originals and all 12 test results are on our Kudzu Root Starch page. We do not hold HACCP or ISO 22000 certification."),
     ("Do you export the Canh mandarins too?", "No. Mandarins are fresh fruit and are currently sold within Vietnam only. For export we offer kudzu root starch."),
 ]
 SPEC_PDF = "assets/thoc-kudzu-root-starch-spec-sheet.pdf"
@@ -863,12 +870,12 @@ footer{{margin-top:14px;padding-top:10px;border-top:2px solid #245c33;font-size:
 footer b{{color:#173f23}}
 .note{{font-size:8.5pt;color:#55615a;margin-top:8px}}
 @media screen and (max-width:700px){{.sheet{{padding:16px}} .pics{{grid-template-columns:repeat(2,1fr)}} th{{width:40%}}}}
-@media print{{body,.sheet{{background:#fff}} .sheet{{padding:0}}}}
+@media print{{body,.sheet{{background:#fff}} .sheet{{padding:0}} table{{font-size:9pt}} th,td{{padding:4px 8px}} .pics img{{aspect-ratio:16/9}} h1{{margin-top:10px}} footer{{margin-top:8px}}}}
 </style></head>
 <body><div class="sheet">
-<header><img src="../assets/logo-thoc-mark.png" alt="THOC logo"><div><b>The Hung Organic Cooperative (THOC)</b><span>Lien Lac village, Vu Lang commune, Lang Son, Vietnam</span></div></header>
+<header><img src="../assets/logo-thoc-mark.png" alt="THOC logo"><div><b>The Hung Organic Cooperative (THOC)</b><span>Lien Lac village, Vu Lang commune, Lang Son, Vietnam · Reg. no. 4900951365</span></div></header>
 <h1>Kudzu Root Starch</h1>
-<p class="sub">Specification sheet for importers and wholesale buyers · Updated October 2026</p>
+<p class="sub">Specification sheet for importers and wholesale buyers · Updated December 2026</p>
 <div class="pics">{pics}</div>
 <table>
 {spec_rows()}
