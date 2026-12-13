@@ -384,6 +384,11 @@ def p_about():
     {figure("vung-hoa-800.webp", "Nương sắn dây dưới chân núi đá vôi ở Vũ Lăng", 800, 1000)}
     <p><strong>Hợp tác xã Thế Hưng Organic (THOC)</strong> là hợp tác xã nông nghiệp ở xã Vũ Lăng, vùng núi đá vôi Bắc Sơn, tỉnh Lạng Sơn. Các thành viên trồng và tự chế biến hai sản phẩm chính: <a href="san-day.html">Tinh Bột Sắn Dây</a> và <a href="cam-duong-canh.html">Cam Đường Canh</a>.</p>
 
+    <h2>Câu chuyện của chúng tôi</h2>
+    <p>Ở Vũ Lăng, người dân bám nương, bám đất giữa những mỏm đá tai mèo. Chúng tôi chọn cây sắn dây vì nó không cần đất bằng: rễ đâm sâu vào lòng đá, uống nước ngầm trong lành. <strong>Từ năm 2024, hợp tác xã gây dựng vùng nguyên liệu sắn dây 3 ha</strong>, dẫn nước lên đồi cao và chăm từng luống, với mong muốn mỗi mùa sương đi qua, triền núi xanh thêm và mỗi mái nhà no đủ hơn. Năm 2026, hợp tác xã đưa máy móc vào sản xuất.</p>
+    <blockquote class="poem"><p>Sương giăng đỉnh núi mờ xa,<br>Rễ sâu ôm đá chắt ra vị lành.<br>Lọc trong từ vạt đồi xanh,<br>Gửi trao một chén chân thành về xuôi.</p></blockquote>
+    <p><a href="san-day.html#cau-chuyen">Đọc trọn câu chuyện sản phẩm →</a></p>
+
     <h2>Sắn dây: tự trồng, tự lọc, tự sấy</h2>
     <p>Sắn dây được trồng trên nương dưới chân núi đá. Củ đào về được rửa sạch, nghiền, rồi <strong>lọc và lắng nhiều lượt bằng tay</strong> đến khi bột trắng trong. Từ năm 2026, hợp tác xã đã đầu tư <strong>lò sấy nhiều tầng</strong> thay cho phơi nắng, nên bột khô đều, không bám bụi và không phụ thuộc thời tiết. Bột không tẩy trắng, không pha thêm gì.</p>
     <ol class="howsteps">
@@ -676,6 +681,11 @@ def p_about_en():
   <article class="article wrap">
     <figure><img src="../assets/v2/vung-hoa-800.webp" alt="Kudzu fields below limestone mountains in Vu Lang" width="800" height="1000" loading="lazy"></figure>
     <p><strong>The Hung Organic Cooperative (THOC)</strong> is an agricultural cooperative in Vu Lang commune, in the limestone mountains of Bac Son, Lang Son province, northern Vietnam. Members grow and process two products: kudzu root starch and Canh mandarins.</p>
+    <h2>Our story</h2>
+    <p>In Vu Lang, families farm small fields among sharp limestone outcrops. We chose kudzu because it needs no flat land: its roots push deep into the rock and draw up clean groundwater. <strong>In 2024 the cooperative began building a 3-hectare kudzu growing area</strong>, bringing water up to the high slopes and tending every row, hoping that each misty season would leave the mountainsides greener and every home better off. In 2026 the cooperative brought machinery into production.</p>
+    <blockquote class="poem" lang="vi"><p>Sương giăng đỉnh núi mờ xa,<br>Rễ sâu ôm đá chắt ra vị lành.<br>Lọc trong từ vạt đồi xanh,<br>Gửi trao một chén chân thành về xuôi.</p></blockquote>
+    <p>A Vietnamese verse from our story: mist over distant peaks; deep roots holding the rock, giving a wholesome taste; filtered clear from green hillsides; a sincere cup sent down to the lowlands. <a href="san-day.html#story">Read the full story →</a></p>
+
     <h2>Kudzu root starch</h2>
     <p>Kudzu is grown on fields at the foot of the limestone mountains. The roots are washed, crushed, then <strong>filtered and settled by hand several times</strong> until the starch is clean and white. Since 2026 the cooperative dries the starch in a multi-tray drying oven instead of in the sun. No bleaching, no additives. The cooperative produces approximately 10 to 20 tonnes of starch per month. The starch facility holds <strong>Food Safety Eligibility Certificate No. 98/2026/GCNATTP-SCT</strong> (Lang Son Department of Industry and Trade, valid until 26 Nov 2029), and the starch has an independent laboratory test report (No. 519.26/PKN-KHSS). See both on the <a href="san-day.html#documents">Kudzu Root Starch page</a>.</p>
     <h2>Canh mandarins (VietGAP)</h2>

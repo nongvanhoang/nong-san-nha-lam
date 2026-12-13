@@ -557,3 +557,23 @@ a.card{text-decoration:none;color:inherit}
 .spec.lab small{display:block;color:var(--muted);font-size:13.5px}
 .labnote{color:var(--muted);font-size:14.5px;max-width:760px;margin-top:12px}
 @media (max-width:560px){.cards.docs2{grid-template-columns:1fr}}
+
+/* Câu chuyện sản phẩm (trang Sắn Dây) */
+.tale{padding:clamp(56px,8vw,110px) 0}
+.tale-grid{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(28px,5vw,72px);align-items:start}
+.tale-pic{margin:0;position:sticky;top:96px}
+.tale-pic img{width:100%;height:auto;border-radius:var(--r);box-shadow:var(--sh)}
+.tale .k{display:block;font-size:13px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--orange-d);margin-bottom:10px}
+.tale h2{margin-bottom:22px}
+.tale-text>p{margin:0 0 1.1em;max-width:64ch}
+.poem{margin:28px 0 0;padding:18px 0 18px 24px;border-left:3px solid var(--green)}
+.poem p{margin:0;font:italic 500 clamp(1.2rem,2vw,1.45rem)/1.6 var(--serif);color:var(--green-d)}
+.tale-note{color:var(--muted);font-size:14.5px;margin-top:12px;max-width:64ch}
+@media (max-width:900px){.tale-grid{grid-template-columns:1fr}.tale-pic{position:static;max-width:520px}}
+
+/* Video dọc (9:16) trong mục video */
+.vert{display:grid;grid-template-columns:minmax(0,320px) minmax(0,1fr);gap:clamp(20px,4vw,48px);align-items:center;margin-top:clamp(22px,3vw,32px);background:var(--card);border-radius:var(--r);padding:clamp(14px,2vw,22px);box-shadow:var(--sh)}
+.vert .player{aspect-ratio:9/16;box-shadow:none}
+.vert h3{font-size:1.35rem;margin-bottom:10px}
+.vert p{color:var(--muted);max-width:52ch;margin:0}
+@media (max-width:700px){.vert{grid-template-columns:1fr}.vert .player{max-width:340px;width:100%;margin:0 auto}}
