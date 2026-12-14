@@ -634,7 +634,7 @@ def p_si():
     <h2>Hỏi nhanh</h2>
     {faq_html(SI_QA)}
   </article>"""
-    html = head(f, t, d, "home/og-san-day.jpg", "website", faq_schema(SI_QA)) + nav(f, "en/san-day.html#export")
+    html = head(f, t, d, "home/og-san-day-1226.jpg", "website", faq_schema(SI_QA)) + nav(f, "en/san-day.html#export")
     html += phead([("index.html", "Trang chủ"), ("san-day.html", "Sắn Dây"), ("", "Mua sỉ")], "Mua sỉ Tinh Bột Sắn Dây", "Túi 5kg, 10kg cho quán chè, nhà hàng, đại lý. Nhắn để nhận báo giá theo số lượng.")
     html += body + buy_sd("Đặt túi lớn hoặc túi thử", big=True) + "\n</main>\n" + FOOT
     return f, html
