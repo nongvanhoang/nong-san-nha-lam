@@ -8,11 +8,11 @@
     "director": "Hà Quang Chiến",
     "registration_no": "4900951365"
   },
-  "updated_at": "2026-12-13",
+  "updated_at": "2026-12-14",
   "products": [
     {
       "id": "tinh-bot-san-day",
-      "name": "Tinh Bột Sắn Dây",
+      "name": "Tinh Bột Sắn Dây Thế Hưng Bắc Sơn",
       "description": "Làm tại nhà, lọc thủ công và sấy bằng lò sấy chuyên dụng, không hoá chất, không chất tẩy trắng.",
       "season": "quanh_nam",
       "certification": {
@@ -24,7 +24,10 @@
         "scope": "Sản xuất tinh bột sắn dây",
         "self_declaration": "01/2026/THOC",
         "lab_report": "519.26/PKN-KHSS, Viện Khoa học Sự sống - ĐH Nông Lâm Thái Nguyên (VILAS 603), 30/11/2026",
-        "files": ["docs/assets/giay-to/thoc-giay-chung-nhan-attp-98-2026.pdf", "docs/assets/giay-to/thoc-phieu-kiem-nghiem-519-26.pdf"]
+        "files": [
+          "docs/assets/giay-to/thoc-giay-chung-nhan-attp-98-2026.pdf",
+          "docs/assets/giay-to/thoc-phieu-kiem-nghiem-519-26.pdf"
+        ]
       },
       "variants": [
         {
@@ -34,8 +37,26 @@
         },
         {
           "unit": "kg",
+          "package": "hộp 500g",
+          "price_vnd": 100000,
+          "note": "bao bì hộp giấy mới 12/2026"
+        },
+        {
+          "unit": "kg",
           "package": "túi 1kg",
           "price_vnd": 180000
+        },
+        {
+          "unit": "kg",
+          "package": "hộp 1kg",
+          "price_vnd": 200000,
+          "note": "bao bì hộp giấy mới 12/2026"
+        },
+        {
+          "unit": "kg",
+          "package": "túi 2kg",
+          "price_vnd": 350000,
+          "note": "bao bì túi mới 12/2026"
         },
         {
           "unit": "kg",
@@ -50,7 +71,8 @@
           "price_note": "CẦN CẬP NHẬT - chưa chốt giá; đã lên web 2026-10-25 dạng \"Nhắn báo giá\" (chủ shop duyệt), chưa đăng sàn"
         }
       ],
-      "stock_note": "Luôn có sẵn, đặt là giao ngay"
+      "stock_note": "Luôn có sẵn, đặt là giao ngay",
+      "product_line": "Thế Hưng Bắc Sơn"
     },
     {
       "id": "cam-duong-canh",

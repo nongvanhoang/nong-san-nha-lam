@@ -577,3 +577,6 @@ a.card{text-decoration:none;color:inherit}
 .vert h3{font-size:1.35rem;margin-bottom:10px}
 .vert p{color:var(--muted);max-width:52ch;margin:0}
 @media (max-width:700px){.vert{grid-template-columns:1fr}.vert .player{max-width:340px;width:100%;margin:0 auto}}
+
+/* Tên dòng sản phẩm dưới tiêu đề sắn dây (14/12) */
+.h1sub{display:block;font-size:.5em;letter-spacing:.08em;text-transform:uppercase;color:var(--orange-d);margin-top:6px}

@@ -70,9 +70,12 @@
   Bao bì mới (hộp 500g/1kg, túi 2/5/10kg) tên **"Tinh bột sắn dây Thế Hưng Bắc Sơn"**, ảnh ở `Tài Liệu Công Ty/`
   (chưa đưa lên web). Số liệu lệch cần chủ shop chốt: tờ câu chuyện "1,2 tấn củ → 200kg" vs hộp "12 tấn → 1.500kg".
 
-- **GIÁ MỚI (chủ shop chốt 2026-12-13)**: túi sắn dây 1kg **180.000đ** (cũ 155.000đ), hộp 1kg **200.000đ** (chưa lên web,
-  chờ bước 4 bao bì), túi 0,5kg vẫn 80.000đ. Giá web đọc từ `data/products.json`. Đã bỏ chữ "lợi hơn" ở túi 1kg (2×0,5kg
-  rẻ hơn). Bài đăng/video đã dựng trước 13/12 (gói 14 ngày, configs_v2 g1412) còn ghi 155.000đ.
+- **GIÁ MỚI (chủ shop chốt 2026-12-13)**: túi sắn dây 1kg **180.000đ** (cũ 155.000đ), hộp 1kg **200.000đ**, túi 0,5kg vẫn 80.000đ.
+  **Bước 4 LIVE 14/12**: thêm hộp 500g **100.000đ** (id hop05), hộp 1kg 200.000đ (hop1), túi 2kg **350.000đ** (sd2) vào
+  san-day/index/dat-truoc + EN; tên dòng sản phẩm "Tinh Bột Sắn Dây Thế Hưng Bắc Sơn" (H1 trang sắn dây, schema brand, tên đơn hàng).
+  Ảnh bao bì cắt từ file thiết kế: assets/v2/g-sd0-1200.webp (ảnh đầu gallery), sd-hop05/sd-hop1/sd-tui2-480.webp.
+  Bài viết tự sinh (tao_trang_noi_dung.py) vẫn chỉ bán túi 0,5/1kg. Túi 0,5/1kg cũ vẫn bán (ảnh túi trong cũ). Giá web đọc từ `data/products.json`. Đã bỏ chữ "lợi hơn" ở túi 1kg (2×0,5kg
+  rẻ hơn). Gói 14 ngày đã sửa 180k (14/12: chữ + dựng lại 5 video VI); bài 13/12 đã đăng với giá cũ. Gói 30-ngay_2026-11 + templates còn 155k (đã hết hạn/không tự đăng).
 - **Câu chuyện sản phẩm (2026-12-13)**: lời văn của chủ shop (tờ "Câu chuyện sản phẩm") lên trang Sắn Dây mục #cau-chuyen
   (EN #story, bản dịch) — sửa tay HTML; bản rút gọn + 4 câu thơ ở ve-chung-toi/en/about (trong tao_trang_noi_dung.py).
   ĐÃ BỎ câu số liệu "1,2 tấn → 200kg" vì lệch với hộp ("12 tấn → 1.500kg") — chủ shop chưa chốt.
