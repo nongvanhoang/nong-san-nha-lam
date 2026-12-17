@@ -112,6 +112,11 @@
     "whatsapp": "+84 363 589 920",
     "shipping_area": "Giao hàng toàn quốc",
     "export_note": "Chỉ nhận trao đổi xuất khẩu cho Tinh Bột Sắn Dây, chưa nhận xuất khẩu Cam Đường Canh (trái tươi, cần giấy kiểm dịch thực vật)",
-    "shopee": "https://shopee.vn/shop/1700409288"
+    "shopee": "https://shopee.vn/shop/1700409288",
+    "shopee_cam_loai1": {
+      "thung_5_10_20kg": "https://shopee.vn/product/1700409288/43837511866",
+      "thung_30_40_50kg": "https://shopee.vn/product/1700409288/55673293865",
+      "ghi_chu": "Giá trên Shopee cao hơn giá web vì cộng phí sàn (thu về ≥40k/kg). Listing size S/M/L cũ đã ẩn 18/12/2026."
+    }
   }
 }
