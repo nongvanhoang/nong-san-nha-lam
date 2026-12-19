@@ -33,7 +33,7 @@ async def tts(text, voice, rate, out):
 
 def lam(bai, voice, rate, tmp):
     video = (ROOT / bai["video"]).resolve()
-    goc = video.with_name("video_khong_giong.mp4")
+    goc = video.with_name(video.stem + "_khong_giong.mp4")
     if not goc.exists():
         shutil.copy2(video, goc)
     dv = dai(goc)
@@ -60,7 +60,7 @@ def lam(bai, voice, rate, tmp):
            f"[g]asplit=2[g1][g2];"
            f"[0:a]volume=0.9[n];[n][g1]sidechaincompress=threshold=0.03:ratio=8:attack=20:release=400[nd];"
            f"[nd][g2]amix=inputs=2:duration=first:normalize=0,loudnorm=I=-14:TP=-1.5:LRA=11[a]")
-    ra = video.with_name("video_tmp_giong.mp4")
+    ra = video.with_name(video.stem + "_tmp_giong.mp4")
     r = subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(goc), "-i", str(mp3), "-filter_complex", loc,
                         "-map", "0:v", "-map", "[a]", "-c:v", "copy", "-c:a", "aac", "-b:a", "160k", "-ar", "48000",
                         "-movflags", "+faststart", str(ra)], capture_output=True, text=True, encoding="utf-8", errors="replace")
@@ -78,7 +78,11 @@ def main():
     voice = cfg.get("giong", "vi-VN-HoaiMyNeural")
     rate = cfg.get("toc_do", "+8%")
     with tempfile.TemporaryDirectory() as tmp:
-        ok = sum(lam(b, voice, rate, tmp) for b in cfg["bai"])
+        ok = 0
+        for i, b in enumerate(cfg["bai"]):
+            if i:
+                time.sleep(cfg.get("nghi_giua", 20))  # nghỉ giữa các bài để Edge-TTS không chặn
+            ok += lam(b, voice, rate, tmp)
     print(f"Xong {ok}/{len(cfg['bai'])} video")
 
 
