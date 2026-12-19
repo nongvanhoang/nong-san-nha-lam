@@ -63,3 +63,7 @@ tai_chinh/
 
 # File thu âm giọng thật (gốc, không lên repo public)
 content/video/giong_that/
+data/telegram_state.json
+data/gui_bai_telegram.log
+data/telegram_config.json
+content/video/anh_slide/

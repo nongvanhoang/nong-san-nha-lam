@@ -38,6 +38,13 @@ Kinh doanh nông sản gia đình. Claude là trợ lý của chủ shop: viết
   `data/`, PDF gốc VietGAP và tên/địa chỉ 3 thành viên khác trong giấy đó.
 - File mới có dữ liệu khách/kinh doanh: thêm `.gitignore` TRƯỚC. Không bỏ 2 bước kiểm tra git/backup trong `kiem_tra_he_thong.py`.
 
+## Tự đưa tài liệu lên GitHub (chủ shop cho phép 19/12/2026, không cần hỏi lại)
+- Sửa xong tài liệu hướng dẫn/hồ sơ (`.md`) của dự án thì tự commit + push `main`, rồi báo 1 dòng. Không cần chờ nhắc.
+- Trước khi push: đọc phần thay đổi, đối chiếu mục "Riêng tư". Có dữ liệu khách, SĐT/email người khác, CCCD, tài khoản, mật khẩu,
+  giá vốn/lãi/tiền thu về, chiến lược với sàn → KHÔNG đưa lên, tách sang `tai_chinh/` và báo chủ shop.
+- Chỉ `git add` đúng file vừa làm, không `git add -A`; file đang sửa dở của phiên khác để nguyên. Không force push.
+- Không áp dụng cho `docs/` (web), giá, xoá file: làm theo yêu cầu từng lần.
+
 ## Tông giọng và nội dung
 - Gần gũi, chân thật, xưng "nhà mình"/"shop mình"; câu ngắn dễ đọc trên điện thoại; 1–2 emoji (🍊, 🌾). Nhấn tự nhiên, nguồn gốc rõ.
 - Không nói "chữa bệnh"; chỉ nói công dụng dân gian (giải nhiệt, mát, nấu chè, pha nước).

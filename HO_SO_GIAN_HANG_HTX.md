@@ -1,0 +1,146 @@
+# Hồ sơ gian hàng HTX trên Shopee + TikTok Shop (soạn 17-12-2026)
+
+## Cách chia shop (chủ shop chốt 17/12/2026)
+
+| Shop | Đứng tên | Bán gì |
+|---|---|---|
+| **Shopee "Cam Đường Canh TH"** (shop cũ, 106 đánh giá, 4,85★) | như cũ | **Cam Đường Canh** theo mùa. Giữ nguyên, không đổi tên |
+| **Shopee mới** | **Hợp tác xã Thế Hưng Organic** | **Tinh bột sắn dây** |
+| **TikTok Shop mới** | **Hợp tác xã Thế Hưng Organic** | **Tinh bột sắn dây** (gắn vào video kênh @thehungorganic) |
+
+**Giá trên sàn = 200.000đ/kg cho mọi quy cách** (chủ shop chốt 17/12). Giá trên website giữ nguyên.
+
+| Phân loại | Giá sàn |
+|---|---|
+| Túi 0,5kg | 100.000đ |
+| Hộp 500g | 100.000đ |
+| Túi 1kg | 200.000đ |
+| Hộp 1kg | 200.000đ |
+| Túi 2kg | 400.000đ |
+
+Túi 5kg/10kg chưa đưa lên sàn (chưa có giá).
+
+---
+
+## 1. Giấy tờ cần có trước khi bấm đăng ký
+
+| Giấy | Có chưa | File |
+|---|---|---|
+| Giấy chứng nhận đăng ký HTX (mã số 4900951365) | ✅ | `Tài Liệu Công Ty/GCN HTX Thế Hưng.pdf` |
+| Giấy chứng nhận cơ sở đủ điều kiện ATTP số 98/2026 | ✅ | `Tài Liệu Công Ty/2026.11. cap GCN co so du dieu kien ATTP ....pdf` |
+| Phiếu kiểm nghiệm 519.26/PKN-KHSS | ✅ | `Tài Liệu Công Ty/Phieu ket qua kiem nghiem.pdf` |
+| Bản tự công bố sản phẩm 01/2026/THOC | ⚠️ **chưa thấy file**, cần chụp/scan có dấu đỏ | |
+| **CCCD 2 mặt của người đại diện pháp luật HTX** (Giám đốc Hà Quang Chiến) | ⚠️ cần xin | sàn có thể bắt quét mặt chính người này |
+| **Tài khoản ngân hàng đứng tên HTX** | ⚠️ cần kiểm tra | sàn trả tiền vào tài khoản trùng tên người bán |
+| Số điện thoại + email **chưa dùng cho shop Shopee cũ** | ⚠️ | gợi ý: thehungorganic@gmail.com |
+
+Sàn đòi bản scan/ảnh chụp màu **giấy gốc, có dấu và chữ ký**, còn hiệu lực.
+
+---
+
+## 2. Thứ tự làm
+
+### Bước 1: TikTok Shop (làm trước, vì kênh TikTok đã đăng video hằng ngày)
+1. Vào https://seller-vn.tiktok.com, đăng ký bằng thehungorganic@gmail.com.
+2. Loại người bán: chọn **Công ty** (HTX tính là tổ chức), KHÔNG chọn cá nhân.
+3. Tên cửa hàng: `Thế Hưng Organic`
+4. Tải GCN đăng ký HTX, CCCD người đại diện, điền địa chỉ lấy hàng (Thôn Liên Lạc, xã Vũ Lăng, Lạng Sơn).
+5. Liên kết tài khoản ngân hàng của HTX.
+6. Duyệt xong: vào **Tài khoản liên kết**, nối kênh TikTok **@thehungorganic** làm tài khoản chính thức
+   → từ đó gắn giỏ hàng vào video được.
+
+### Bước 2: Shopee shop mới
+1. Vào https://banhang.shopee.vn, đăng ký bằng số điện thoại + email **khác** shop cam cũ.
+2. Loại hình: **Doanh nghiệp/Hộ kinh doanh** → tải GCN HTX + CCCD người đại diện.
+3. Tên shop: `Thế Hưng Organic - Sắn Dây Bắc Sơn` (nếu bị trùng thì bỏ đuôi).
+4. Liên kết tài khoản ngân hàng HTX.
+
+### Bước 3: Đăng sản phẩm (giống nhau ở cả 2 sàn, dùng chữ ở mục 3 + ảnh ở mục 4)
+### Bước 4: Báo Claude link 2 shop → Claude gắn link vào website + mô tả các kênh + bài đăng.
+
+---
+
+## 3. Chữ dán sẵn
+
+**Ảnh đại diện shop**: `content/kenh_assets/logo-tron/` (bản tròn, KHÔNG dùng logo bầu dục)
+
+**Giới thiệu shop** (dưới 500 ký tự):
+```
+Hợp tác xã Thế Hưng Organic – Vũ Lăng, Bắc Sơn, Lạng Sơn 🌿
+Tinh bột sắn dây Thế Hưng Bắc Sơn: 100% sắn dây nguyên chất từ vùng nguyên liệu của HTX, lọc nhiều lượt, sấy bằng lò chuyên dụng, không chất tẩy trắng.
+Cơ sở đủ điều kiện ATTP số 98/2026/GCNATTP-SCT · Sản phẩm tự công bố 01/2026/THOC.
+Ảnh, video trong shop đều là ảnh thật tại vườn và xưởng của HTX.
+```
+
+**Tên sản phẩm** (dưới 120 ký tự):
+```
+Tinh Bột Sắn Dây Nguyên Chất Thế Hưng Bắc Sơn Lạng Sơn - Không Tẩy Trắng - Túi/Hộp 500g 1kg 2kg
+```
+
+**Ngành hàng**: tìm "tinh bột" hoặc "bột làm bánh/bột các loại" trong nhánh Thực phẩm khô (tên nhánh mỗi sàn
+khác nhau, chọn nhánh gần nhất).
+
+**Phân loại "Quy cách"**: 5 dòng như bảng giá ở đầu file.
+
+**Thuộc tính bắt buộc**:
+- Thương hiệu: Thế Hưng Bắc Sơn (nếu sàn không có trong danh sách thì chọn "No brand", sau đăng ký thương hiệu riêng)
+- Xuất xứ: Việt Nam · Thành phần: 100% tinh bột sắn dây
+- Hạn sử dụng: **24 tháng kể từ ngày sản xuất** (in trên bao bì) · Ngày sản xuất: in trên bao bì
+- Tên, địa chỉ tổ chức chịu trách nhiệm: Hợp tác xã Thế Hưng Organic, Thôn Liên Lạc, xã Vũ Lăng, tỉnh Lạng Sơn
+- Cân nặng + kích thước gói hàng: **[CHỦ SHOP CÂN ĐO THẬT]** từng quy cách (cả hộp/túi + lớp gói ngoài)
+
+**Mô tả sản phẩm**:
+```
+TINH BỘT SẮN DÂY THẾ HƯNG BẮC SƠN – Chắt từ đất đá, gửi vị thanh lành
+
+🌿 Nguồn gốc: vùng nguyên liệu của Hợp tác xã Thế Hưng Organic tại xã Vũ Lăng, Bắc Sơn, Lạng Sơn.
+🌿 Thành phần: 100% tinh bột sắn dây nguyên chất.
+🌿 Cách làm: củ tươi nghiền, lọc tách xơ nhiều lượt, để lắng rồi sấy khô bằng lò sấy chuyên dụng. Không chất tẩy trắng.
+🌿 Đặc tính: bột mịn, màu trắng tự nhiên, mùi thơm nhẹ, vị thanh mát đặc trưng.
+
+📄 Giấy tờ:
+- Giấy chứng nhận cơ sở đủ điều kiện ATTP số 98/2026/GCNATTP-SCT (Sở Công Thương Lạng Sơn)
+- Bản tự công bố sản phẩm số 01/2026/THOC
+- Phiếu kiểm nghiệm số 519.26/PKN-KHSS (Viện Khoa học Sự sống – ĐH Nông Lâm Thái Nguyên). Xem đầy đủ tại thehungorganic.com
+
+🥣 Cách dùng:
+- Pha chín: hoà 2–3 thìa bột với ít nước lạnh cho tan, đổ nước sôi vào khuấy đều đến khi bột trong lại. Thêm chút đường phèn tuỳ thích.
+- Pha nước ấm với chanh: 1–2 thìa bột với nước ấm, khuấy đều, vắt thêm vài giọt chanh.
+- Nấu chè, pha cùng sữa đặc: dùng tạo độ sánh cho các món chè.
+
+📦 Quy cách: túi 0,5kg · hộp 500g · túi 1kg · hộp 1kg · túi 2kg
+🗓 Hạn sử dụng 24 tháng kể từ ngày sản xuất (in trên bao bì).
+🏠 Bảo quản nơi khô ráo, thoáng mát, tránh ánh nắng. Đậy kín sau khi mở.
+⚠️ Không dùng khi đã hết hạn, bị ẩm mốc hoặc có mùi lạ.
+
+🔁 Đổi trả: thực phẩm nên không nhận đổi trả hàng đã mở/đã dùng. Đổi hàng mới hoặc hoàn tiền nếu hàng hư hỏng do vận chuyển, giao sai loại/số lượng hoặc lỗi sản xuất – quay video lúc mở hàng và báo shop trong 24 giờ.
+```
+(Không viết "chữa bệnh", "giải độc gan"… Chỉ nói thanh mát, cách dùng.)
+
+**Trả lời mẫu trong khung chat**:
+- *Hạn dùng?* → "Dạ 24 tháng kể từ ngày sản xuất, ngày sản xuất in trên bao bì ạ. Bảo quản nơi khô ráo, đậy kín sau khi mở."
+- *Có giấy tờ không?* → "Dạ có ạ: HTX có giấy chứng nhận đủ điều kiện ATTP số 98/2026, sản phẩm tự công bố 01/2026/THOC và phiếu kiểm nghiệm 519.26. Bản đầy đủ ở thehungorganic.com, mục Giấy tờ trên trang Sắn Dây."
+- *Có pha trộn không?* → "Dạ 100% tinh bột sắn dây nguyên chất, không pha bột khác, không tẩy trắng ạ."
+- *Hàng lỗi thì sao?* → "Dạ bạn quay video lúc mở hàng và nhắn shop trong 24 giờ, hư do vận chuyển/giao sai/lỗi sản xuất shop đổi mới hoặc hoàn tiền ạ."
+
+---
+
+## 4. Ảnh + video
+
+| Thứ tự | File | Ghi chú |
+|---|---|---|
+| 1 (ảnh bìa sản phẩm) | `docs/assets/shopee/htx/01-chinh-bo-san-pham.jpg` | 1200×1200, dựng từ bản thiết kế bao bì |
+| Ảnh phân loại hộp 500g | `docs/assets/shopee/htx/pl-hop05.jpg` | dùng luôn cho túi 0,5kg đến khi có ảnh túi |
+| Ảnh phân loại hộp 1kg | `docs/assets/shopee/htx/pl-hop1.jpg` | dùng luôn cho túi 1kg |
+| Ảnh phân loại túi 2kg | `docs/assets/shopee/htx/pl-tui2.jpg` | |
+| 2–7 | 6 ảnh quy trình trong `docs/assets/shopee/` (củ tươi, nghiền, lọc tay, sấy, bột khô, vườn) | đã đóng logo từ 09/2026 |
+| Video | `content/video/output/san-day-hanh-trinh-day-du.mp4` (34s) | TikTok Shop: thêm `san-day-cu-tuoi.mp4` |
+
+**Nên làm sớm**: chụp ảnh **hộp/túi đã in thật** (đặt cạnh bát bột + cốc nước pha) để thay ảnh 1 và ảnh phân loại.
+Ảnh hiện tại là bản thiết kế phẳng, vẫn hiện khung cửa sổ đỏ của file in. Đăng tạm được, nhưng ảnh thật bán tốt hơn.
+
+---
+
+## 5. Bảng giá sàn cam + combo
+
+Tài liệu nội bộ, chỉ có trên máy: `tai_chinh/GIA_SAN_CAM_COMBO.md`.
