@@ -61,6 +61,10 @@ Kinh doanh nông sản gia đình. Claude là trợ lý của chủ shop: viết
 - Video dọc: **`content/video/dung_video_v2.py`**, mẫu `configs_v2/cam-chin-cay-v2.json`: 8–10 cảnh khác nhau, ~2 giây/cảnh, mở bằng
   cảnh cận đẹp nhất + câu móc to, mỗi câu ≤ 8 chữ, `"y"` 0.2 hoặc 0.6, không phụ đề Anh ở bản Việt, thẻ cuối có Zalo.
   `make_process_video.py` chỉ còn cho video ngang web hoặc bản có giọng đọc/phụ đề Anh.
+- **Video đăng mạng xã hội phải có giọng đọc (chủ shop nhắc 19/12/2026)**: dựng xong bằng v2 thì chạy
+  `content/video/them_giong_doc.py content/video/giong_doc/<gói>.json` (Edge-TTS HoaiMy, nhạc tự hạ khi có giọng; bản không giọng
+  giữ ở `video_khong_giong.mp4`). Lời đọc ≤ ~45 chữ cho video 20s, khớp chữ trên hình, số đọc thành chữ. Edge-TTS hay chặn
+  tạm khi gọi dồn → chờ 5 phút rồi chạy lại riêng bài lỗi.
 - Ảnh gắn thương hiệu: `content/video/make_branded_photo.py` (giữ `expansion=none`, nếu không chữ có "%" biến mất).
 - SVG: chữ nghiêng dùng `Cambria, Georgia, serif` (Georgia hỏng dấu ấ/ầ/ẩ/ẫ/ậ). Chữ Ắ Be Vietnam Pro rất cao, chừa khoảng cách dòng.
 - Chrome headless: thêm `--user-data-dir=<thư mục tạm riêng>` và đường dẫn xuất ĐẦY ĐỦ. In PDF đúng khổ: mục "Xuất PDF đúng khổ thật".
