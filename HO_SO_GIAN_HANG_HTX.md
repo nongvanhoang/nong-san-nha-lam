@@ -117,11 +117,22 @@ TINH BỘT SẮN DÂY THẾ HƯNG BẮC SƠN – Chắt từ đất đá, gửi 
 ```
 (Không viết "chữa bệnh", "giải độc gan"… Chỉ nói thanh mát, cách dùng.)
 
-**Trả lời mẫu trong khung chat**:
-- *Hạn dùng?* → "Dạ 24 tháng kể từ ngày sản xuất, ngày sản xuất in trên bao bì ạ. Bảo quản nơi khô ráo, đậy kín sau khi mở."
-- *Có giấy tờ không?* → "Dạ có ạ: HTX có giấy chứng nhận đủ điều kiện ATTP số 98/2026, sản phẩm tự công bố 01/2026/THOC và phiếu kiểm nghiệm 519.26. Shop gửi bạn ảnh nguyên phiếu ngay trong khung chat này ạ." (Không gửi link web/Zalo/SĐT trong chat sàn: sàn cấm dẫn khách ra ngoài.)
-- *Có pha trộn không?* → "Dạ 100% tinh bột sắn dây nguyên chất, không pha bột khác, không tẩy trắng ạ."
-- *Hàng lỗi thì sao?* → "Dạ bạn quay video lúc mở hàng và nhắn shop trong 24 giờ, hư do vận chuyển/giao sai/lỗi sản xuất shop đổi mới hoặc hoàn tiền ạ."
+**Trả lời nhanh trong khung chat (TikTok Shop + Shopee)** — dán vào mục "Trả lời nhanh"/"Câu hỏi thường gặp" của từng sàn.
+Quy tắc: KHÔNG gửi link web, Zalo, SĐT, email (sàn cấm dẫn khách ra ngoài, dễ bị phạt). Không nói "chữa bệnh", "giải độc".
+Giá ghi theo giá sàn hiện tại; đổi giá thì sửa câu 1.
+
+1. *Giá bao nhiêu?* → "Dạ túi 0,5kg và hộp 500g 100.000đ, túi 1kg và hộp 1kg 200.000đ, túi 2kg 400.000đ ạ. Hộp có quai xách, hợp làm quà; túi tiết kiệm để dùng hằng ngày."
+2. *Hạn dùng?* → "Dạ 24 tháng kể từ ngày sản xuất, ngày sản xuất in trên bao bì ạ. Shop gửi hàng mới đóng, bạn yên tâm."
+3. *Pha thế nào?* → "Dạ pha chín: 2–3 thìa bột hoà ít nước nguội cho tan, đổ nước sôi vào khuấy đều (hoặc đun nhỏ lửa) đến khi bột chuyển trong là chín, thêm chút đường phèn tuỳ thích. Pha sống thì hoà với nước ấm, vắt thêm vài giọt chanh ạ."
+4. *Có pha trộn, tẩy trắng không?* → "Dạ 100% tinh bột sắn dây nguyên chất, lọc tay nhiều lượt, sấy bằng lò sấy, không chất tẩy trắng, không phụ gia ạ."
+5. *Có giấy tờ không?* → "Dạ có ạ: giấy chứng nhận cơ sở đủ điều kiện ATTP số 98/2026/GCNATTP-SCT, bản tự công bố 01/2026/THOC và phiếu kiểm nghiệm 519.26/PKN-KHSS đủ 12 chỉ tiêu. Shop gửi bạn ảnh nguyên giấy ngay trong khung chat này nhé." (Gửi NGUYÊN phiếu, không cắt một phần.)
+6. *Sắn dây ở đâu?* → "Dạ củ trồng ở vùng nguyên liệu của Hợp tác xã Thế Hưng Organic, xã Vũ Lăng, Bắc Sơn, Lạng Sơn, trên đất núi đá vôi ạ. HTX tự đào, tự lọc, tự sấy, tự đóng gói."
+7. *Ship bao lâu, phí bao nhiêu?* → "Dạ shop đóng hàng gửi đi từ Lạng Sơn [CHỦ SHOP ĐIỀN: gửi trong mấy ngày]. Phí ship và thời gian giao sàn tự tính theo địa chỉ của bạn, hiện ở bước thanh toán; có mã miễn phí vận chuyển thì sàn tự trừ ạ."
+8. *Bảo quản thế nào?* → "Dạ để nơi khô ráo, thoáng mát, tránh nắng. Mở ra rồi thì dùng thìa khô, buộc/đậy kín miệng túi hoặc cho vào hũ kín ạ."
+9. *Hàng lỗi, vỡ thì sao?* → "Dạ bạn quay video lúc mở hàng và nhắn shop trong 24 giờ. Hư do vận chuyển, giao sai hoặc lỗi sản xuất shop đổi mới hoặc hoàn tiền ạ. Thực phẩm đã mở dùng thì shop không nhận đổi trả, mong bạn thông cảm."
+10. *Mua nhiều/mua sỉ có giảm không?* → "Dạ có ạ. Bạn nhắn shop số lượng và quy cách cần (túi/hộp, bao nhiêu kg), shop báo giá tốt nhất ngay trong khung chat này nhé." (Đơn sỉ lớn vẫn chốt qua sàn hoặc chủ shop tự quyết, không tự gửi SĐT.)
+
+Thêm cho khách hỏi quà Tết: "Dạ hộp 500g và 1kg có quai xách, in đẹp, nhiều khách mua biếu Tết ạ. Bạn đặt nhiều hộp shop gói cẩn thận từng hộp."
 
 ---
 
