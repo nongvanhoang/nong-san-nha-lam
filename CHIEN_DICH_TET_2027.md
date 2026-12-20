@@ -34,8 +34,8 @@ thủ công". **Giá chưa chốt** — tính từ giá gốc + chi phí hộp +
 
 | Gói | Gồm | Giá gốc cộng lại (theo `products.json`) | Giá hộp quà |
 |---|---|---|---|
-| Gói nhỏ | Cam 5kg + Sắn dây 0,5kg | 275.000 + 80.000 = 355.000đ | `[CẦN CHỐT]` |
-| Gói lớn | Cam 10kg + Sắn dây 1kg | 500.000 + 155.000 = 655.000đ | `[CẦN CHỐT]` |
+| Gói nhỏ | Cam 5kg + Sắn dây 0,5kg | 275.000 + 80.000 = 355.000đ | **419.000đ** (chốt tạm 20/12) |
+| Gói lớn | Cam 10kg + Sắn dây 1kg | 500.000 + 155.000 = 655.000đ | **749.000đ** (chốt tạm 20/12) |
 | Gói doanh nghiệp | Theo số lượng, có thể in lời chúc/logo công ty | — | báo giá riêng |
 
 Cần quyết: chi phí hộp/túi quà mỗi gói · có tặng thiệp viết tay không · gửi xa (ngoài miền Bắc) cam có giữ được
@@ -65,6 +65,8 @@ lại khi chốt giá). Chỉ cần mua hộp/túi quà trơn (kraft hoặc tron
 đặt in hộp riêng — rẻ và nhanh hơn, đúng tinh thần "gia đình sản xuất nhỏ" đã chọn cho Shopee. Khi có
 giá, gửi thẻ này kèm file nhãn sắn dây cho xưởng in quen (cùng 1 lần đặt).
 
+**20/12/2026: CHỐT TẠM 419.000đ / 749.000đ** (chủ duyệt đề xuất của Claude, đã gồm hộp, chưa gồm ship). Hộp + in đang là ƯỚC TÍNH ~40k/~60k: có giá hộp thật thì chỉnh lại. Đã đưa lên dat-truoc.html + qua-tet-2027.html.
+
 ## 3. Bài mới soạn sẵn (chỉ những bài còn thiếu — phần còn lại dùng kho có sẵn)
 
 ### Bài A — Facebook/Zalo: Mở đặt trước hộp quà Tết (đăng từ 15/11)
@@ -75,8 +77,8 @@ giá, gửi thẻ này kèm file nhãn sắn dây cho xưởng in quen (cùng 1 
 > 🍊 **Cam Đường Canh** vườn nhà — thành viên HTX Thế Hưng Organic, có chứng nhận VietGAP, chín tự nhiên trên cây
 > 🌾 **Tinh bột sắn dây** lọc tay, sấy lò sấy riêng, không hoá chất, không tẩy trắng
 >
-> Gói nhỏ: cam 5kg + sắn dây 0,5kg — `[GIÁ]`
-> Gói lớn: cam 10kg + sắn dây 1kg — `[GIÁ]`
+> Gói nhỏ: cam 5kg + sắn dây 0,5kg — **419.000đ**
+> Gói lớn: cam 10kg + sắn dây 1kg — **749.000đ**
 >
 > Cam chỉ có khoảng 3 tháng mỗi năm nên nhà mình nhận **đặt trước**, vào mùa là hái và gửi theo thứ tự đặt.
 > 👉 Đặt trước trong 1 phút: thehungorganic.com/dat-truoc.html?chon=qua-nho
