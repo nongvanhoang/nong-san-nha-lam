@@ -1,5 +1,10 @@
 # 7 kịch bản reel THOC (28/12/2026 → 03/01/2027)
 
+> **Bản đã dựng (20/12):** nguồn chuẩn là `scripts/tao_goi_7_ngay_2026-12.py` (cảnh, chữ, lời đọc, chú thích từng kênh).
+> Khác so với bản nháp dưới đây: **bài 3 đổi thành "Vườn VietGAP tròn 1 năm"** (vì "106 đánh giá" đã đăng 25/12 trong gói 14 ngày);
+> bỏ clip khung 720x1558 (bảng điều khiển, tay cầm bánh, túi bột) và ảnh phiếu kiểm nghiệm (video chỉ ghép clip);
+> bài 4 đăng 08:30, bài 5 đăng 09:00; bài 7 không hứa ghim đáp án. Gói: `content/dang_da_kenh/7-ngay_2026-12/`.
+
 Khuôn học từ reel kiểu "1 con số lớn mở đầu": **2 giây đầu = 1 con số thật, chữ to** → 15–20 giây cảnh thật →
 1 câu chốt. Khác reel gốc: có **giọng đọc tiếng Việt** (luật 19/12), và mọi con số đều là số thật đã có giấy/nguồn.
 
