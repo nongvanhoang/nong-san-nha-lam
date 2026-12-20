@@ -136,6 +136,8 @@ TINH BỘT SẮN DÂY THẾ HƯNG BẮC SƠN – Chắt từ đất đá, gửi 
 | 2–7 | 6 ảnh quy trình trong `docs/assets/shopee/` (củ tươi, nghiền, lọc tay, sấy, bột khô, vườn) | đã đóng logo từ 09/2026 |
 | Video | `content/video/output/san-day-len-ke-san.mp4` (18s, hộp trên kệ, KHÔNG có thẻ Zalo) | Đã gắn TikTok Shop 20/12. Không dùng bản có giọng (lời đọc có "nhắn Zalo") |
 
+**BỘ 9 ẢNH CHÍNH (từ 20/12 tối, đã thay trên TikTok Shop)**: `docs/assets/shopee/htx/dep/01..09-*.jpg` theo đúng thứ tự số. Dựng lại bằng `scripts/tao_bo_anh_san.py <thư mục khung hình>` (ảnh/clip thật, chỉnh sáng nhẹ, không giá, không SĐT). Shopee dùng y hệt bộ này.
+
 **Ảnh hộp thật (có từ 20/12)**: `docs/assets/shopee/htx/that-01-hop-1kg-500g.jpg` (để ảnh bìa), `that-02-mat-sau.jpg`, `that-03-tren-ke.jpg`, `that-04-xep-chong.jpg`.
 Thứ tự đang dùng trên TikTok Shop: that-01 → 01-chinh-bo-san-pham → that-02 → that-03 → that-04 → củ tươi → lọc tay → sấy → vườn. Shopee dùng y hệt.
 Còn thiếu: ảnh túi 0,5kg và túi 1kg thật (đang để trống ảnh phân loại 2 túi này).
