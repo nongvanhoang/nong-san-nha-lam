@@ -87,7 +87,7 @@ khác nhau, chọn nhánh gần nhất).
 - Xuất xứ: Việt Nam · Thành phần: 100% tinh bột sắn dây
 - Hạn sử dụng: **24 tháng kể từ ngày sản xuất** (in trên bao bì) · Ngày sản xuất: in trên bao bì
 - Tên, địa chỉ tổ chức chịu trách nhiệm: Hợp tác xã Thế Hưng Organic, Thôn Liên Lạc, xã Vũ Lăng, tỉnh Lạng Sơn
-- Cân nặng + kích thước gói hàng: **[CHỦ SHOP CÂN ĐO THẬT]** từng quy cách (cả hộp/túi + lớp gói ngoài)
+- Cân nặng gói hàng (đang dùng trên TikTok Shop 20/12, chủ shop cân lại khi có hàng thật): túi 0,5kg 550g · hộp 500g 650g · túi 1kg 1050g · hộp 1kg 1200g · túi 2kg 2050g. Kích thước gói: chưa đo, để trống nếu sàn cho phép.
 
 **Mô tả sản phẩm**:
 ```
@@ -101,7 +101,7 @@ TINH BỘT SẮN DÂY THẾ HƯNG BẮC SƠN – Chắt từ đất đá, gửi 
 📄 Giấy tờ:
 - Giấy chứng nhận cơ sở đủ điều kiện ATTP số 98/2026/GCNATTP-SCT (Sở Công Thương Lạng Sơn)
 - Bản tự công bố sản phẩm số 01/2026/THOC
-- Phiếu kiểm nghiệm số 519.26/PKN-KHSS (Viện Khoa học Sự sống – ĐH Nông Lâm Thái Nguyên). Xem đầy đủ tại thehungorganic.com
+- Phiếu kiểm nghiệm số 519.26/PKN-KHSS (Viện Khoa học Sự sống – ĐH Nông Lâm Thái Nguyên), đủ 12 chỉ tiêu. Nhắn shop để xem nguyên phiếu.
 
 🥣 Cách dùng:
 - Pha chín: hoà 2–3 thìa bột với ít nước lạnh cho tan, đổ nước sôi vào khuấy đều đến khi bột trong lại. Thêm chút đường phèn tuỳ thích.
@@ -119,7 +119,7 @@ TINH BỘT SẮN DÂY THẾ HƯNG BẮC SƠN – Chắt từ đất đá, gửi 
 
 **Trả lời mẫu trong khung chat**:
 - *Hạn dùng?* → "Dạ 24 tháng kể từ ngày sản xuất, ngày sản xuất in trên bao bì ạ. Bảo quản nơi khô ráo, đậy kín sau khi mở."
-- *Có giấy tờ không?* → "Dạ có ạ: HTX có giấy chứng nhận đủ điều kiện ATTP số 98/2026, sản phẩm tự công bố 01/2026/THOC và phiếu kiểm nghiệm 519.26. Bản đầy đủ ở thehungorganic.com, mục Giấy tờ trên trang Sắn Dây."
+- *Có giấy tờ không?* → "Dạ có ạ: HTX có giấy chứng nhận đủ điều kiện ATTP số 98/2026, sản phẩm tự công bố 01/2026/THOC và phiếu kiểm nghiệm 519.26. Shop gửi bạn ảnh nguyên phiếu ngay trong khung chat này ạ." (Không gửi link web/Zalo/SĐT trong chat sàn: sàn cấm dẫn khách ra ngoài.)
 - *Có pha trộn không?* → "Dạ 100% tinh bột sắn dây nguyên chất, không pha bột khác, không tẩy trắng ạ."
 - *Hàng lỗi thì sao?* → "Dạ bạn quay video lúc mở hàng và nhắn shop trong 24 giờ, hư do vận chuyển/giao sai/lỗi sản xuất shop đổi mới hoặc hoàn tiền ạ."
 
@@ -134,10 +134,13 @@ TINH BỘT SẮN DÂY THẾ HƯNG BẮC SƠN – Chắt từ đất đá, gửi 
 | Ảnh phân loại hộp 1kg | `docs/assets/shopee/htx/pl-hop1.jpg` | dùng luôn cho túi 1kg |
 | Ảnh phân loại túi 2kg | `docs/assets/shopee/htx/pl-tui2.jpg` | |
 | 2–7 | 6 ảnh quy trình trong `docs/assets/shopee/` (củ tươi, nghiền, lọc tay, sấy, bột khô, vườn) | đã đóng logo từ 09/2026 |
-| Video | `content/video/output/san-day-hanh-trinh-day-du.mp4` (34s) | TikTok Shop: thêm `san-day-cu-tuoi.mp4` |
+| Video | `content/video/output/san-day-len-ke-san.mp4` (18s, hộp trên kệ, KHÔNG có thẻ Zalo) | Đã gắn TikTok Shop 20/12. Không dùng bản có giọng (lời đọc có "nhắn Zalo") |
 
-**Nên làm sớm**: chụp ảnh **hộp/túi đã in thật** (đặt cạnh bát bột + cốc nước pha) để thay ảnh 1 và ảnh phân loại.
-Ảnh hiện tại là bản thiết kế phẳng, vẫn hiện khung cửa sổ đỏ của file in. Đăng tạm được, nhưng ảnh thật bán tốt hơn.
+**Ảnh hộp thật (có từ 20/12)**: `docs/assets/shopee/htx/that-01-hop-1kg-500g.jpg` (để ảnh bìa), `that-02-mat-sau.jpg`, `that-03-tren-ke.jpg`, `that-04-xep-chong.jpg`.
+Thứ tự đang dùng trên TikTok Shop: that-01 → 01-chinh-bo-san-pham → that-02 → that-03 → that-04 → củ tươi → lọc tay → sấy → vườn. Shopee dùng y hệt.
+Còn thiếu: ảnh túi 0,5kg và túi 1kg thật (đang để trống ảnh phân loại 2 túi này).
+
+**Ảnh bìa shop**: `docs/assets/shopee/htx/bia-shop-1200x600.jpg` (Shopee, trang trí shop) · ảnh đại diện: `content/kenh_assets/logo-tron/logo-tron-day-du-1080.png`.
 
 ---
 
