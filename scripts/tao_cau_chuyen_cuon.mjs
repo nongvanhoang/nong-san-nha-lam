@@ -74,7 +74,7 @@ ${chapter({ cls: 'ch-sd', id: 't-qt', lang: 'vi', pre: '', kick: 'Quy trình · 
 ` },
   { file: 'cam-duong-canh.html', start: '  <section class="info" aria-labelledby="t-mc">', end: '  <section aria-labelledby="t-co">',
     html: `  <section class="story solo" id="quy-trinh" aria-labelledby="t-mc">
-${chapter({ cls: 'ch-cam', id: 't-mc', lang: 'vi', pre: '', kick: 'Một mùa cam · 6 bước', title: 'Từ nụ hoa đến thùng cam trên tay bạn', lead: 'Ảnh chụp thật trong vườn: cây được để ra hoa, đậu quả và chín theo đúng mùa. Cuộn chậm để xem từng bước.', steps: CAM, tag: 'h2', more: ['dat-truoc.html?chon=cam10', 'Đặt trước Cam Đường Canh'] })}  </section>
+${chapter({ cls: 'ch-cam', id: 't-mc', lang: 'vi', pre: '', kick: 'Một mùa cam · 6 bước', title: 'Từ nụ hoa đến thùng cam trên tay bạn', lead: 'Ảnh chụp thật trong vườn: cây được để ra hoa, đậu quả và chín theo đúng mùa. Cuộn chậm để xem từng bước.', steps: CAM, tag: 'h2', more: ['dat-truoc.html?chon=cam10', 'Đặt Cam Đường Canh'] })}  </section>
 
 ` },
   { file: 'en/index.html', start: '  <section id="process"', end: '  <section class="revs" id="reviews"',
