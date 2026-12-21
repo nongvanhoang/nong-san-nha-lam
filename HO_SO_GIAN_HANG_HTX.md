@@ -165,7 +165,7 @@ Còn thiếu: ảnh túi 0,5kg và túi 1kg thật (đang để trống ảnh ph
 
 **Shopee cam trên shop HTX (đăng 21/12/2026, ID 53423386272)**: thùng 5kg 295.000đ · 10kg 570.000đ · 20kg 1.130.000đ, kho 1.000 mỗi loại; cân nặng 5.500/10.800/21.600g; 9 ảnh `docs/assets/shopee/cam/dep/` (không dùng 08b), video `content/video/output/san-cam-tu-vuon.mp4` (không có Zalo). Bật Nhanh + Hàng Cồng Kềnh (Nhanh tối đa 10kg/kiện). HSD ghi 7-10 ngày. Mã THEHSAN10 áp dụng cả cam. Hết mùa thì ẨN sản phẩm.
 
-**Trả lời nhanh cam (Shopee HTX, ĐÃ cài 21/12/2026)**: nhóm "Cam Đường Canh - câu hỏi thường gặp", 9 câu: giá · loại quả · nguồn gốc · VietGAP · gửi hàng 1-2 ngày · bảo quản · cam dập · quà Tết trước 26/1/2027 · từ 30kg báo giá. Tin chào tự động đã thêm cam. Đổi giá cam thì sửa câu 1; hết mùa thì TẮT nhóm này và bỏ cam khỏi tin chào. Giới thiệu shop bản có cam (mục 3): CHƯA thay trên Shopee, chờ chủ shop nhập mật khẩu.
+**Trả lời nhanh cam (Shopee HTX, ĐÃ cài 21/12/2026)**: nhóm "Cam Đường Canh - câu hỏi thường gặp", 9 câu: giá · loại quả · nguồn gốc · VietGAP · gửi hàng 1-2 ngày · bảo quản · cam dập · quà Tết trước 26/1/2027 · từ 30kg báo giá. Tin chào tự động đã thêm cam. Đổi giá cam thì sửa câu 1; hết mùa thì TẮT nhóm này và bỏ cam khỏi tin chào. Giới thiệu shop bản có cam (mục 3): ĐÃ thay trên Shopee 21/12/2026.
 
 **Ảnh bìa shop**: `docs/assets/shopee/htx/bia-shop-1200x600.jpg` (Shopee, trang trí shop) · ảnh đại diện: `content/kenh_assets/logo-tron/logo-tron-day-du-1080.png`.
 
