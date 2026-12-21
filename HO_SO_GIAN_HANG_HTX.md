@@ -157,7 +157,7 @@ Còn thiếu: ảnh túi 0,5kg và túi 1kg thật (đang để trống ảnh ph
 - 9 ảnh chính = bộ `docs/assets/shopee/htx/dep/` (giống Shopee). Mô tả thêm mục HẠN DÙNG + CÁCH PHA NHANH.
 - Ảnh phân loại: BỎ hết cả 5 (TikTok bắt buộc đủ 5 hoặc không có; chưa có ảnh túi 0,5kg/1kg thật, không tự sửa nhãn 2kg thành ảnh khác). Có ảnh túi thật thì thêm lại cả 5.
 - Tuân thủ sản phẩm: Giấy chứng nhận cơ sở đủ điều kiện ATTP · 98/2026/GCNATTP-SCT · 26/11/2026 · Sở Công Thương Lạng Sơn.
-- Số hàng tạm 100/100/100/100/50 (giống Shopee) chờ chủ shop báo số thật.
+- Số hàng: đã điền theo số chủ shop báo 21/12, Shopee và TikTok giống nhau. Hạn gửi vẫn để mặc định, chờ chủ shop xác nhận.
 - Chat/trả lời nhanh/tin chào TikTok: khoá đến khi shop được duyệt → làm giống Shopee sau.
 - Còn 1 việc bắt buộc chủ shop tự làm: "Kết nối cửa hàng với tài khoản TikTok" (@thehungorganic).
 
