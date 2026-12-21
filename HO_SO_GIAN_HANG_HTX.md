@@ -5,7 +5,7 @@
 | Shop | Đứng tên | Bán gì |
 |---|---|---|
 | **Shopee "Cam Đường Canh TH"** (shop cũ, 106 đánh giá, 4,85★) | như cũ | **Cam Đường Canh** theo mùa. Giữ nguyên, không đổi tên |
-| **Shopee mới** | **Hợp tác xã Thế Hưng Organic** | **Tinh bột sắn dây** |
+| **Shopee mới "Thế Hưng Organic"** — https://shopee.vn/shop/1939316990 (sản phẩm: https://shopee.vn/product/1939316990/45023439697) | **Hợp tác xã Thế Hưng Organic** | **Tinh bột sắn dây** · LIVE 21/12/2026 |
 | **TikTok Shop mới** | **Hợp tác xã Thế Hưng Organic** | **Tinh bột sắn dây** (gắn vào video kênh @thehungorganic) |
 
 **Giá trên sàn = 200.000đ/kg cho mọi quy cách** (chủ shop chốt 17/12). Giá trên website giữ nguyên.
