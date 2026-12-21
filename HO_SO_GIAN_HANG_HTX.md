@@ -67,8 +67,8 @@ Sàn đòi bản scan/ảnh chụp màu **giấy gốc, có dấu và chữ ký*
 **Giới thiệu shop** (dưới 500 ký tự):
 ```
 Hợp tác xã Thế Hưng Organic – Vũ Lăng, Bắc Sơn, Lạng Sơn 🌿
-Tinh bột sắn dây Thế Hưng Bắc Sơn: 100% sắn dây nguyên chất từ vùng nguyên liệu của HTX, lọc nhiều lượt, sấy bằng lò chuyên dụng, không chất tẩy trắng.
-Cơ sở đủ điều kiện ATTP số 98/2026/GCNATTP-SCT · Sản phẩm tự công bố 01/2026/THOC.
+Tinh bột sắn dây Thế Hưng Bắc Sơn: 100% sắn dây nguyên chất, lọc nhiều lượt, sấy bằng lò chuyên dụng, không chất tẩy trắng. Cơ sở đủ điều kiện ATTP số 98/2026/GCNATTP-SCT, tự công bố 01/2026/THOC.
+Cam Đường Canh loại 1 (theo mùa): quả bi đều, chín cây mới hái, vườn VietGAP số 112/CN-TĐC-TT-20-0012.
 Ảnh, video trong shop đều là ảnh thật tại vườn và xưởng của HTX.
 ```
 
@@ -164,6 +164,8 @@ Còn thiếu: ảnh túi 0,5kg và túi 1kg thật (đang để trống ảnh ph
 **Shopee sắn dây, rà lại 21/12/2026 chiều**: thông số đã điền 9/18 (các ô còn lại bỏ trống vì khác nhau theo từng quy cách hoặc không đúng, không bấm "Áp dụng tất cả"). Ô "Chứng từ sản phẩm" chỉ dành cho hàng nội địa Trung Quốc, bỏ qua. Nút "Đẩy" ở danh sách sản phẩm là quảng cáo TRẢ TIỀN, không bấm khi chưa có ngân sách. Mã khách mới **THEHSAN10**: giảm 10.000đ, đơn từ 200.000đ, 30 lượt, 14:31 21/12/2026 → 23:59 26/01/2027.
 
 **Shopee cam trên shop HTX (đăng 21/12/2026, ID 53423386272)**: thùng 5kg 295.000đ · 10kg 570.000đ · 20kg 1.130.000đ, kho 1.000 mỗi loại; cân nặng 5.500/10.800/21.600g; 9 ảnh `docs/assets/shopee/cam/dep/` (không dùng 08b), video `content/video/output/san-cam-tu-vuon.mp4` (không có Zalo). Bật Nhanh + Hàng Cồng Kềnh (Nhanh tối đa 10kg/kiện). HSD ghi 7-10 ngày. Mã THEHSAN10 áp dụng cả cam. Hết mùa thì ẨN sản phẩm.
+
+**Trả lời nhanh cam (Shopee HTX, ĐÃ cài 21/12/2026)**: nhóm "Cam Đường Canh - câu hỏi thường gặp", 9 câu: giá · loại quả · nguồn gốc · VietGAP · gửi hàng 1-2 ngày · bảo quản · cam dập · quà Tết trước 26/1/2027 · từ 30kg báo giá. Tin chào tự động đã thêm cam. Đổi giá cam thì sửa câu 1; hết mùa thì TẮT nhóm này và bỏ cam khỏi tin chào. Giới thiệu shop bản có cam (mục 3): CHƯA thay trên Shopee, chờ chủ shop nhập mật khẩu.
 
 **Ảnh bìa shop**: `docs/assets/shopee/htx/bia-shop-1200x600.jpg` (Shopee, trang trí shop) · ảnh đại diện: `content/kenh_assets/logo-tron/logo-tron-day-du-1080.png`.
 
