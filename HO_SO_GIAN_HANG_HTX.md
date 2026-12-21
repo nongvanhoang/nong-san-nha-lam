@@ -1,11 +1,11 @@
 # Hồ sơ gian hàng HTX trên Shopee + TikTok Shop (soạn 17-12-2026)
 
-## Cách chia shop (chủ shop chốt 17/12/2026)
+## Cách chia shop (chủ shop chốt lại 21/12/2026: shop HTX bán CẢ sắn dây và cam)
 
 | Shop | Đứng tên | Bán gì |
 |---|---|---|
-| **Shopee "Cam Đường Canh TH"** (shop cũ, 106 đánh giá, 4,85★) | như cũ | **Cam Đường Canh** theo mùa. Giữ nguyên, không đổi tên |
-| **Shopee mới "Thế Hưng Organic"** — https://shopee.vn/shop/1939316990 (sản phẩm: https://shopee.vn/product/1939316990/45023439697) | **Hợp tác xã Thế Hưng Organic** | **Tinh bột sắn dây** · LIVE 21/12/2026 |
+| **Shopee "Cam Đường Canh TH"** (shop cũ, 106 đánh giá, 4,85★) | như cũ | **Cam Đường Canh** theo mùa. Tạm để nguyên, chưa động vào |
+| **Shopee mới "Thế Hưng Organic"** — https://shopee.vn/shop/1939316990 (sản phẩm: https://shopee.vn/product/1939316990/45023439697) | **Hợp tác xã Thế Hưng Organic** | **Tinh bột sắn dây** · LIVE 21/12/2026 + **Cam Đường Canh** · LIVE 21/12/2026 (https://shopee.vn/product/1939316990/53423386272) |
 | **TikTok Shop mới** | **Hợp tác xã Thế Hưng Organic** | **Tinh bột sắn dây** (gắn vào video kênh @thehungorganic) |
 
 **Giá trên sàn = 200.000đ/kg cho mọi quy cách** (chủ shop chốt 17/12). Giá trên website giữ nguyên.
@@ -162,6 +162,8 @@ Còn thiếu: ảnh túi 0,5kg và túi 1kg thật (đang để trống ảnh ph
 - Còn 1 việc bắt buộc chủ shop tự làm: "Kết nối cửa hàng với tài khoản TikTok" (@thehungorganic).
 
 **Shopee sắn dây, rà lại 21/12/2026 chiều**: thông số đã điền 9/18 (các ô còn lại bỏ trống vì khác nhau theo từng quy cách hoặc không đúng, không bấm "Áp dụng tất cả"). Ô "Chứng từ sản phẩm" chỉ dành cho hàng nội địa Trung Quốc, bỏ qua. Nút "Đẩy" ở danh sách sản phẩm là quảng cáo TRẢ TIỀN, không bấm khi chưa có ngân sách. Mã khách mới **THEHSAN10**: giảm 10.000đ, đơn từ 200.000đ, 30 lượt, 14:31 21/12/2026 → 23:59 26/01/2027.
+
+**Shopee cam trên shop HTX (đăng 21/12/2026, ID 53423386272)**: thùng 5kg 295.000đ · 10kg 570.000đ · 20kg 1.130.000đ, kho 1.000 mỗi loại; cân nặng 5.500/10.800/21.600g; 9 ảnh `docs/assets/shopee/cam/dep/` (không dùng 08b), video `content/video/output/san-cam-tu-vuon.mp4` (không có Zalo). Bật Nhanh + Hàng Cồng Kềnh (Nhanh tối đa 10kg/kiện). HSD ghi 7-10 ngày. Mã THEHSAN10 áp dụng cả cam. Hết mùa thì ẨN sản phẩm.
 
 **Ảnh bìa shop**: `docs/assets/shopee/htx/bia-shop-1200x600.jpg` (Shopee, trang trí shop) · ảnh đại diện: `content/kenh_assets/logo-tron/logo-tron-day-du-1080.png`.
 
