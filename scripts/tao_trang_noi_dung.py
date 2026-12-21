@@ -184,19 +184,19 @@ def buy_sd(title="Mua Tinh Bột Sắn Dây", big=False):
 
 
 def buy_cam():
-    rows = [var_row("cam5", "Thùng 5kg", "Đặt trước mùa mới", PRICE["thùng 5kg"]),
-            var_row("cam10", "Thùng 10kg", "Đặt trước mùa mới", PRICE["thùng 10kg"])]
+    rows = [var_row("cam5", "Thùng 5kg", "Đang vào mùa, hái theo đơn", PRICE["thùng 5kg"]),
+            var_row("cam10", "Thùng 10kg", "Đang vào mùa, hái theo đơn", PRICE["thùng 10kg"])]
     return f"""
   <section id="mua" aria-labelledby="t-mua">
     <div class="wrap" style="max-width:780px">
       <article class="prod rise">
         <div class="img" style="aspect-ratio:16/9"><img src="assets/v2/cam-bo-1200.webp" alt="Cam Đường Canh vừa hái" width="1200" height="900" loading="lazy"></div>
         <div class="body">
-          <h3 id="t-mua">Đặt trước Cam Đường Canh mùa mới</h3>
-          <p class="desc">Vườn đạt VietGAP, chín tự nhiên trên cây. Thu hoạch khoảng tháng 11 âm lịch đến tháng 1 năm sau, đặt trước chưa cần thanh toán.</p>
+          <h3 id="t-mua">Đặt Cam Đường Canh đang vào mùa</h3>
+          <p class="desc">Vườn đạt VietGAP, chín tự nhiên trên cây. Thu hoạch khoảng tháng 11 âm lịch đến tháng 1 năm sau, đặt là nhà mình hái rồi gửi. Đặt hàng chưa cần thanh toán.</p>
           <ul class="vars">{''.join(rows)}</ul>
           <div class="acts">
-            <a class="btn" id="buyGo" data-def="cam10" href="dat-truoc.html?chon=cam10">Đặt trước</a>
+            <a class="btn" id="buyGo" data-def="cam10" href="dat-truoc.html?chon=cam10">Đặt hàng</a>
             <a class="btn ghost" href="cam-duong-canh.html">Xem chi tiết</a>
           </div>
         </div>
