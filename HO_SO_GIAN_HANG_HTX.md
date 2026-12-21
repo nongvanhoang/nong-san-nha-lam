@@ -153,6 +153,14 @@ Thêm cho khách hỏi quà Tết (CHƯA dùng: shop mới chưa có đơn, bỏ
 Thứ tự đang dùng trên TikTok Shop: that-01 → 01-chinh-bo-san-pham → that-02 → that-03 → that-04 → củ tươi → lọc tay → sấy → vườn. Shopee dùng y hệt.
 Còn thiếu: ảnh túi 0,5kg và túi 1kg thật (đang để trống ảnh phân loại 2 túi này).
 
+**TikTok Shop, 21/12/2026: sản phẩm sắn dây ĐÃ GỬI DUYỆT** (ID 1739231609549522580), hiện cho khách khi shop được duyệt.
+- 9 ảnh chính = bộ `docs/assets/shopee/htx/dep/` (giống Shopee). Mô tả thêm mục HẠN DÙNG + CÁCH PHA NHANH.
+- Ảnh phân loại: BỎ hết cả 5 (TikTok bắt buộc đủ 5 hoặc không có; chưa có ảnh túi 0,5kg/1kg thật, không tự sửa nhãn 2kg thành ảnh khác). Có ảnh túi thật thì thêm lại cả 5.
+- Tuân thủ sản phẩm: Giấy chứng nhận cơ sở đủ điều kiện ATTP · 98/2026/GCNATTP-SCT · 26/11/2026 · Sở Công Thương Lạng Sơn.
+- Số hàng tạm 100/100/100/100/50 (giống Shopee) chờ chủ shop báo số thật.
+- Chat/trả lời nhanh/tin chào TikTok: khoá đến khi shop được duyệt → làm giống Shopee sau.
+- Còn 1 việc bắt buộc chủ shop tự làm: "Kết nối cửa hàng với tài khoản TikTok" (@thehungorganic).
+
 **Ảnh bìa shop**: `docs/assets/shopee/htx/bia-shop-1200x600.jpg` (Shopee, trang trí shop) · ảnh đại diện: `content/kenh_assets/logo-tron/logo-tron-day-du-1080.png`.
 
 ---
