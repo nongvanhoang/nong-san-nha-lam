@@ -158,3 +158,9 @@ HSD sắn dây trên tem = NSX + 24 tháng (chủ shop báo 2–3 năm, in mức
 - **«Kế hoạch vs Thực tế»**: tự điền doanh thu, số đơn, kg, tiền quảng cáo từ sổ đơn + sổ chi phí mỗi sáng thứ Hai (trong bản tin tuần). Muốn cập nhật ngay: đóng Excel, chạy `C:/Users/Admin/AppData/Local/Python/bin/python.exe tai_chinh/cap_nhat_thuc_te.py`.
 - Tiền quảng cáo phải ghi vào tab **Chi phí** (hạng mục Quảng cáo) thì mới tính được quảng cáo/đơn.
 - Dựng lại cả file: `tai_chinh/tao_ke_hoach_tai_chinh.py` — GHI ĐÈ mọi số đã gõ tay trong Excel, sao lưu trước.
+
+## Chỉnh sáng ảnh chụp thật, miễn phí, không AI (thêm 2026-12-22)
+- Dùng khi chụp ảnh hộp in thật, ảnh củ, ảnh vườn bị tối hoặc ám vàng đèn: `C:/Users/Admin/AppData/Local/Python/bin/python.exe scripts/chinh_sang_anh.py "<ảnh hoặc thư mục>"`.
+- Kết quả nằm trong thư mục `da_chinh/` cạnh ảnh gốc: `<tên>-sang.jpg` (ảnh đã chỉnh) và `<tên>-so-sanh.jpg` (trước | sau) để xem lại trước khi dùng.
+- Chỉ chỉnh độ sáng, tương phản và ám màu đèn ở mức nhẹ. Không xoá, không thêm, không đổi hình sản phẩm, đúng quy tắc hình thật. Ảnh cam vẫn giữ màu cam thật; muốn tắt hẳn phần cân màu thì thêm `--khong-can-mau`.
+- Bộ ảnh sàn hiện tại (`docs/assets/shopee/`) đã soát ngày 22/12: không cần chỉnh.
