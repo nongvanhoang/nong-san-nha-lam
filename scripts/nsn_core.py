@@ -32,13 +32,13 @@ B2B_FIELDS = [
     "Email", "Website", "Facebook", "Nguon", "Trang_thai", "Ghi_chu",
 ]
 
-ORDER_FIELDS = ["date", "customer", "product", "qty", "unit", "unit_price_vnd", "channel", "status", "phone", "address", "note"]
+ORDER_FIELDS = ["date", "customer", "product", "qty", "unit", "unit_price_vnd", "channel", "status", "phone", "address", "note", "ma_don"]
 BATCH_FIELDS = ["date", "product", "batch_id", "quantity", "unit", "note"]
 EXPENSE_FIELDS = ["date", "category", "amount_vnd", "note"]
 CUSTOMER_FIELDS = ["name", "phone", "address", "note", "updated_at"]
 CHANNELS = ["facebook", "zalo", "shopee", "lazada", "tiktok", "offline"]
-STATUSES = ["moi", "da_giao", "da_huy"]
-STATUS_LABELS = {"moi": "Mới", "da_giao": "Đã giao", "da_huy": "Đã huỷ"}
+STATUSES = ["moi", "da_dong", "da_gui", "da_giao", "da_huy"]
+STATUS_LABELS = {"moi": "Mới", "da_dong": "Đã đóng hàng", "da_gui": "Đã gửi đi", "da_giao": "Đã giao", "da_huy": "Đã huỷ"}
 EXPENSE_CATEGORIES = [
     "nguyen_lieu", "bao_bi_nhan", "van_chuyen", "quang_cao",
     "in_an", "dung_cu_may_moc", "giay_to_phap_ly", "khac",
@@ -96,7 +96,59 @@ def append_row(path: Path, fields: list, row: dict):
         writer.writerow(row)
 
 
-def add_order(*, date_str=None, customer, product, qty, unit="kg", unit_price, channel, status="moi", phone="", address="", note=""):
+def _ensure_order_header():
+    """Sổ cũ chưa có cột ma_don: ghi lại header + dữ liệu qua file tạm rồi os.replace (không mất dòng)."""
+    if not ORDERS_CSV.exists():
+        return
+    with ORDERS_CSV.open("r", newline="", encoding="utf-8") as f:
+        header = next(csv.reader(f), [])
+    if header == ORDER_FIELDS:
+        return
+    rows = load_rows(ORDERS_CSV)
+    tmp_path = ORDERS_CSV.with_suffix(".csv.tmp")
+    with tmp_path.open("w", newline="", encoding="utf-8") as f:
+        writer = csv.DictWriter(f, fieldnames=ORDER_FIELDS, extrasaction="ignore")
+        writer.writeheader()
+        for r in rows:
+            writer.writerow({k: r.get(k, "") or "" for k in ORDER_FIELDS})
+    os.replace(tmp_path, ORDERS_CSV)
+
+
+def next_order_code(date_str=None):
+    """Mã đơn DH-YYMMDD-NN, NN tăng theo số đơn (không phải số dòng) trong ngày."""
+    d = parse_date(date_str) if date_str else date.today()
+    prefix = f"DH-{d.strftime('%y%m%d')}-"
+    used = {r.get("ma_don", "") for r in load_rows(ORDERS_CSV) if (r.get("ma_don") or "").startswith(prefix)}
+    n = 1
+    while f"{prefix}{n:02d}" in used:
+        n += 1
+    return f"{prefix}{n:02d}"
+
+
+def update_order_status(ma_don, status, note_add=""):
+    """Đổi trạng thái mọi dòng của 1 mã đơn (vd moi -> da_dong -> da_gui). Ghi qua file tạm."""
+    if status not in STATUSES:
+        raise ValueError(f"Trạng thái không hợp lệ: {status}")
+    _ensure_order_header()
+    rows = load_rows(ORDERS_CSV)
+    hit = [r for r in rows if r.get("ma_don") == ma_don]
+    if not hit:
+        raise ValueError(f"Không thấy mã đơn {ma_don}")
+    for r in hit:
+        r["status"] = status
+        if note_add:
+            r["note"] = (r.get("note", "") + " | " + note_add).strip(" |")
+    tmp_path = ORDERS_CSV.with_suffix(".csv.tmp")
+    with tmp_path.open("w", newline="", encoding="utf-8") as f:
+        writer = csv.DictWriter(f, fieldnames=ORDER_FIELDS, extrasaction="ignore")
+        writer.writeheader()
+        writer.writerows(rows)
+    os.replace(tmp_path, ORDERS_CSV)
+    backup_data()
+    return hit
+
+
+def add_order(*, date_str=None, customer, product, qty, unit="kg", unit_price, channel, status="moi", phone="", address="", note="", ma_don=""):
     if not customer:
         raise ValueError("Thiếu tên khách hàng")
     if not product:
@@ -111,6 +163,7 @@ def add_order(*, date_str=None, customer, product, qty, unit="kg", unit_price, c
         raise ValueError("Thiếu đơn giá")
     qty = float(qty)
     unit_price = float(unit_price)
+    _ensure_order_header()
     row = {
         "date": date_str or date.today().isoformat(),
         "customer": customer,
@@ -123,6 +176,7 @@ def add_order(*, date_str=None, customer, product, qty, unit="kg", unit_price, c
         "phone": phone or "",
         "address": address or "",
         "note": note or "",
+        "ma_don": ma_don or next_order_code(date_str),
     }
     append_row(ORDERS_CSV, ORDER_FIELDS, row)
     if phone or address:

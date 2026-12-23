@@ -109,6 +109,22 @@ Nhóm 2, và ảnh #1 chờ nhãn in xong), mọi nội dung cần điền đã 
   bình thường, Claude tự dùng.
 - Khi phiên chat quá dài, Claude sẽ nhắc nên `/compact` (thu gọn) để khỏi tốn lượt dùng.
 
+## 1b. Agent nhận đơn + phiếu việc + chăm sóc khách (thêm 2026-12-23)
+
+Cách nhanh nhất mùa Tết: **dán nguyên tin nhắn/ảnh chụp đơn Zalo vào chat Claude** (mở trong thư mục dự án),
+nói "ghi đơn". Agent `thoc-nhan-don` đọc tên, SĐT, địa chỉ, số thùng, cách trả tiền → thiếu gì thì hỏi →
+ghi sổ, trả lại mã đơn `DH-…`.
+
+Mỗi ngày:
+- **Sáng**: "phiếu việc hôm nay" → biết phải hái bao nhiêu kg cam, đóng mấy thùng, đơn sàn nào GẤP (sàn bắt gửi trong 2 ngày),
+  danh sách địa chỉ + tiền thu hộ để tạo vận đơn.
+- **Đóng xong**: "đã đóng DH-…" · **Gửi xong**: "đã gửi DH-… mã vận đơn …" · **Khách huỷ**: "huỷ DH-… lý do …".
+- **Thứ Hai**: "tuần này nhắn ai" → agent `thoc-cham-soc-khach` soạn tin cảm ơn / nhắc mua lại sắn dây / mời đặt cam
+  cho từng khách, bạn tự gửi rồi báo "đã nhắn chị X".
+
+Claude chỉ ghi sổ và soạn tin. Nhắn khách, tạo vận đơn, thu/hoàn tiền vẫn do bạn làm.
+Đơn ghi bằng Sổ Đơn trên điện thoại (mục 8) vẫn dùng được; mỗi món sẽ có mã riêng sau khi "đồng bộ đơn".
+
 ## 8. Ghi đơn ngay trên điện thoại (thêm 2026-09-30)
 
 - Mở **Sổ Đơn Nhà Làm**: https://claude.ai/artifact/U6UNTk3bF9fiehZLdoQwEs (lưu vào màn hình chính điện

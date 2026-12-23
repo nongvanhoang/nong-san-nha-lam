@@ -6,6 +6,35 @@ copy-paste đăng thủ công lên Facebook/Zalo/Shopee/TikTok. Sau khi đăng x
 
 ---
 
+## Zalo — Mời khách cũ mua qua Shopee (2026-12-23)
+
+Gửi tay từng khách, mỗi khách 1 lần; ưu tiên khách mua từ 2 lần hoặc từng khen. KHÔNG hứa quà/giảm giá để đổi đánh giá 5 sao (Shopee phạt). Mã THEHSD10 chỉ áp sắn dây; cam không có mã. Mua kèm sắn dây 90k chỉ chạy 1/1–26/1/2027.
+
+**Mẫu 1 — khách đã mua sắn dây**
+
+Dạ chào anh/chị, nhà mình là Thế Hưng Organic ở Bắc Sơn đây ạ 🌾
+Shop vừa mở gian hàng trên Shopee, mua trên đó được sàn bảo đảm, theo dõi được đơn, lại hay có mã miễn phí ship.
+Nhà mình tặng anh/chị mã THEHSD10: giảm 10k cho đơn sắn dây từ 200k, dùng đến hết 26/1.
+👉 https://shopee.vn/product/1939316990/45023439697
+Anh/chị nhận hàng thấy ưng thì đánh giá giúp shop vài chữ trên Shopee nhé. Shop mới mở nên mỗi đánh giá thật đều quý lắm ạ 🙏
+
+**Mẫu 2 — khách đã mua cam / hay biếu Tết**
+
+Dạ chào anh/chị, cam Đường Canh nhà mình vào mùa rồi ạ 🍊 Vườn VietGAP ở Bắc Sơn, khách đặt mới hái, gửi đi trong 1–2 ngày.
+Năm nay nhà mình bán thêm trên Shopee: thùng 5kg 310k, thùng 10kg 600k.
+Từ 1/1 đến 26/1, ai mua cam trên Shopee được mua kèm 1 hộp sắn dây 500g giá 90k, hợp làm quà Tết luôn ạ.
+👉 https://shopee.vn/product/1939316990/53423386272
+Anh/chị muốn biếu Tết thì đặt trước 26/1 cho kịp nhận nhé. Nhận hàng ưng thì đánh giá giúp shop vài chữ ạ 🙏
+
+**Mẫu 3 — ngắn, gửi chung**
+
+Nhà mình đã có gian hàng Shopee rồi ạ 🌾🍊 Có sắn dây quanh năm và cam Đường Canh vào mùa Tết.
+Mua sắn dây nhập mã THEHSD10 giảm 10k (đơn từ 200k).
+👉 https://shopee.vn/shop/1939316990
+Anh/chị vẫn đặt qua Zalo như cũ được nhé ạ.
+
+---
+
 ## Facebook — Ra mắt tên mới Thế Hưng Organic + video 90 giây (2026-10-20)
 
 Video: `content/video/output/gioi-thieu-thoc.mp4` (bản ngang 92 giây, lời Việt + phụ đề Anh). Ghim bài này lên đầu trang.

@@ -86,6 +86,10 @@ Kinh doanh nông sản gia đình. Claude là trợ lý của chủ shop: viết
 - Đơn: `scripts/add_order.py` · sản xuất: `scripts/add_batch.py` · báo cáo: `scripts/weekly_report.py`. **Luôn quy ra kg**
   (2 thùng 10kg = `--qty 20 --unit kg`). Thiếu số liệu thì hỏi. Thấy cảnh báo tồn kho thì báo chủ shop.
 - Khách: `data/customers.csv`, khớp đúng tên, không tự gộp tên khác nhau.
+- **Nhận đơn (23/12/2026)**: MỌI đơn (Zalo, FB, điện thoại, Shopee, TikTok) ghi qua agent `.claude/agents/thoc-nhan-don.md`
+  → `scripts/ghi_don.py` (1 đơn nhiều món = 1 mã `DH-YYMMDD-NN`, tự quy kg, chặn trùng, giá sàn bắt buộc ghi).
+  Trạng thái: moi → da_dong → da_gui → da_giao (da_huy): `scripts/doi_trang_thai.py`. Phiếu việc sáng: `scripts/phieu_viec_ngay.py`
+  (lưu `data/phieu_viec/`, gitignore). Chăm sóc khách: agent `thoc-cham-soc-khach` + `scripts/danh_sach_cham_soc.py`.
 - Logic chung ở `scripts/nsn_core.py` (dùng cho cả lệnh và app `MO_APP_QUAN_LY.bat`, cổng 8943). Ghi CSV/JSON LUÔN qua file tạm
   rồi `os.replace()` (từng suýt mất 500 dòng khách).
 - `tai_chinh/tao_ke_hoach_tai_chinh.py` chạy lại sẽ GHI ĐÈ số điền tay.

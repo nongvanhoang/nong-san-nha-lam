@@ -67,3 +67,8 @@ data/telegram_state.json
 data/gui_bai_telegram.log
 data/telegram_config.json
 content/video/anh_slide/
+HUONG_DAN_CHUYEN_THU_SHOP.md
+
+# Phiếu việc + nhật ký chăm sóc khách (có tên/SĐT/địa chỉ khách)
+data/phieu_viec/
+data/cham_soc_log.csv
