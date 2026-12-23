@@ -72,3 +72,4 @@ HUONG_DAN_CHUYEN_THU_SHOP.md
 # Phiếu việc + nhật ký chăm sóc khách (có tên/SĐT/địa chỉ khách)
 data/phieu_viec/
 data/cham_soc_log.csv
+data/bao_viec_telegram.log

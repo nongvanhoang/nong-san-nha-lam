@@ -35,10 +35,8 @@ def thanh_toan(note: str):
     return m.group(1) if m else ""
 
 
-def main():
-    ap = argparse.ArgumentParser()
-    ap.add_argument("--khong-luu", action="store_true")
-    a = ap.parse_args()
+def tao_phieu():
+    """Trả (nội dung phiếu markdown, số liệu tổng không có thông tin khách)."""
     today = date.today()
     don = OrderedDict()
     for r in load_rows(ORDERS_CSV):
@@ -50,9 +48,7 @@ def main():
     L = [f"# Phiếu việc {today.strftime('%d/%m/%Y')}", ""]
     if not don:
         L.append("Không có đơn nào đang chờ đóng/gửi. Nếu thực tế có đơn mà sổ trống → dán tin nhắn đơn cho Claude để ghi sổ.")
-        out = "\n".join(L)
-        print(out)
-        return
+        return "\n".join(L), {"so_don": 0, "kg": {}, "gap": 0, "thu_ho": 0.0}
 
     can_dong = defaultdict(float)
     kg_tong = defaultdict(float)
@@ -103,13 +99,27 @@ def main():
     L += ["", "## 4. Sau khi làm", "",
           "- Đóng xong: nhắn Claude \"đã đóng DH-...\" · Gửi xong: \"đã gửi DH-... mã vận đơn ...\".",
           "- Quay video lúc đóng thùng cam (để xử lý khiếu nại dập/hỏng)."]
-    out = "\n".join(L)
+    so_lieu = {"so_don": len(ds), "kg": dict(kg_tong), "gap": sum(1 for t in ds if t[6]),
+               "thu_ho": sum(t[7] for t in zalo if thanh_toan(t[3].get("note")) == "cod")}
+    return "\n".join(L), so_lieu
+
+
+def luu_phieu(out):
+    today = date.today()
+    thu_muc = DATA_DIR / "phieu_viec"
+    thu_muc.mkdir(exist_ok=True)
+    (thu_muc / f"{today.isoformat()}.md").write_text(out + "\n", encoding="utf-8")
+    return f"data/phieu_viec/{today.isoformat()}.md"
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--khong-luu", action="store_true")
+    a = ap.parse_args()
+    out, _ = tao_phieu()
     print(out)
     if not a.khong_luu:
-        thu_muc = DATA_DIR / "phieu_viec"
-        thu_muc.mkdir(exist_ok=True)
-        (thu_muc / f"{today.isoformat()}.md").write_text(out + "\n", encoding="utf-8")
-        print(f"\n(Đã lưu data/phieu_viec/{today.isoformat()}.md)")
+        print(f"\n(Đã lưu {luu_phieu(out)})")
 
 
 if __name__ == "__main__":
