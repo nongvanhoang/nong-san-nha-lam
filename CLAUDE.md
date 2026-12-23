@@ -96,7 +96,7 @@ Kinh doanh nông sản gia đình. Claude là trợ lý của chủ shop: viết
 - Kiểm tra hệ thống hàng tháng: `scripts/kiem_tra_he_thong.py`.
 
 ## Kênh bán và đăng bài
-- Shop Shopee HTX "Thế Hưng Organic" bán CẢ sắn dây và cam (chủ chốt 21/12/2026); shop cũ "Cam Đường Canh TH" tạm để nguyên, không động vào. TikTok Shop: sắn dây. Hồ sơ: `HO_SO_GIAN_HANG_HTX.md`
+- Shopee (chủ chốt lại 23/12/2026): CAM bán ở shop cũ "Cam Đường Canh Thế Hưng" (listing 52853545836 Loại 1 5/10/20kg + 55673293865 thùng lớn); shop HTX "Thế Hưng Organic" chỉ bán sắn dây. TikTok Shop: sắn dây. Hồ sơ: `HO_SO_GIAN_HANG_HTX.md`
   (thay mục 3 của `HO_SO_MANG_XA_HOI.md`). Alibaba/sàn B2B chưa mở. Chào hàng quốc tế: `content/templates/chao_hang_nhom_e_ca_nhan_hoa.md`.
 - **Tự đăng không cần duyệt (chủ chọn 06/12/2026)**: `C:\Users\Admin\TongQuan\dang_bai\dang_thoc.js`, tác vụ `TongQuan_DangBaiTHOC`
   07:15/09:10/20:10: YouTube (cổng Google) + Instagram/TikTok (Buffer riêng). Nguồn `content/dang_da_kenh/<gói>/NN_MMDD_slug/`
