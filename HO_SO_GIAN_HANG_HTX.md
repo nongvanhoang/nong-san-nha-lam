@@ -174,3 +174,5 @@ Còn thiếu: ảnh túi 0,5kg và túi 1kg thật (đang để trống ảnh ph
 ## 5. Bảng giá sàn cam + combo
 
 Tài liệu nội bộ, chỉ có trên máy: `tai_chinh/GIA_SAN_CAM_COMBO.md`.
+
+**Cập nhật 23/12/2026 (Shopee HTX):** Mua Kèm Deal Sốc 1/1–26/1/2027: mua cam được mua kèm hộp sắn dây 500g giá 90.000đ (1 hộp/đơn). Tên 2 sản phẩm thêm "Quà Tết" — **sau 26/1/2027 đổi lại tên cũ**. Cam: sửa thông số Shopee tự điền sai (bỏ trọng lượng 1kg, số lượng 1, thành phần "100% cam Đường Canh tươi"). Danh mục shop: Quà Tết 2027 · Tinh bột sắn dây · Cam Đường Canh (theo mùa) — hết mùa cam thì TẮT danh mục cam; sau Tết TẮT Quà Tết 2027.
