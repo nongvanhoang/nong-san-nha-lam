@@ -158,7 +158,8 @@ Còn thiếu: ảnh túi 0,5kg và túi 1kg thật (đang để trống ảnh ph
 - Ảnh phân loại: BỎ hết cả 5 (TikTok bắt buộc đủ 5 hoặc không có; chưa có ảnh túi 0,5kg/1kg thật, không tự sửa nhãn 2kg thành ảnh khác). Có ảnh túi thật thì thêm lại cả 5.
 - Tuân thủ sản phẩm: Giấy chứng nhận cơ sở đủ điều kiện ATTP · 98/2026/GCNATTP-SCT · 26/11/2026 · Sở Công Thương Lạng Sơn.
 - Số hàng: đã điền theo số chủ shop báo 21/12, Shopee và TikTok giống nhau. Hạn gửi vẫn để mặc định, chờ chủ shop xác nhận.
-- Chat/trả lời nhanh/tin chào TikTok: khoá đến khi shop được duyệt → làm giống Shopee sau.
+- **26/12/2026: shop ĐÃ ĐƯỢC DUYỆT, sản phẩm đang bán.** Link khách: https://www.tiktok.com/view/product/1739231609549522580 (đã gắn nút ở trang Sắn Dây).
+- Chat TikTok (cài 26/12): lời chào + 5 câu hỏi gợi ý (giá, cách pha, giấy tờ, giao hàng, hàng lỗi) ở Trợ giúp AI; 5 câu còn lại ở Trung tâm kiến thức. Đổi giá thì sửa câu "Giá bao nhiêu" ở cả hai sàn.
 - Còn 1 việc bắt buộc chủ shop tự làm: "Kết nối cửa hàng với tài khoản TikTok" (@thehungorganic).
 
 **Shopee sắn dây, rà lại 21/12/2026 chiều**: thông số đã điền 9/18 (các ô còn lại bỏ trống vì khác nhau theo từng quy cách hoặc không đúng, không bấm "Áp dụng tất cả"). Ô "Chứng từ sản phẩm" chỉ dành cho hàng nội địa Trung Quốc, bỏ qua. Nút "Đẩy" ở danh sách sản phẩm là quảng cáo TRẢ TIỀN, không bấm khi chưa có ngân sách. Mã khách mới THEHSAN10 (tạo 21/12, áp cả shop) ĐÃ KẾT THÚC 23/12/2026. Thay bằng mã sản phẩm **THEHSD10** (chỉ sắn dây): giảm 10.000đ, đơn từ 200.000đ, 30 lượt, 1 lượt/người, 23/12/2026 → 23:59 26/01/2027; và **THEHTET15** (chỉ sắn dây): giảm 15.000đ, đơn từ 400.000đ, 20 lượt, 01/01 → 26/01/2027. Cam KHÔNG dùng mã giảm giá.
