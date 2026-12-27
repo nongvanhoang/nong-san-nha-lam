@@ -10,7 +10,7 @@ Tài khoản dùng chung cho cả 2 sàn: **thehungorganic@gmail.com**. Chữ, g
 | Bấm "Tạo tài khoản" lần đầu trên mỗi sàn, đồng ý điều khoản | Claude điền, **chủ shop xác nhận trong chat rồi mới bấm** |
 | Điền tên shop, địa chỉ kho, thông tin HTX (tên, mã số, địa chỉ trụ sở), chọn ngành hàng, vận chuyển | **Claude** |
 | Tải GCN đăng ký HTX, giấy ATTP, phiếu kiểm nghiệm, bản tự công bố | **Claude** (file có sẵn trong máy) |
-| Số CCCD, ảnh 2 mặt CCCD, quét khuôn mặt của người đại diện | **Chủ shop / GĐ Hà Quang Chiến tự làm** (Claude không nhập giấy tờ tuỳ thân) |
+| Số CCCD, ảnh 2 mặt CCCD, quét khuôn mặt của người đại diện | **Người đại diện Nông Thị Hương tự làm** (Claude không nhập giấy tờ tuỳ thân) |
 | Số tài khoản ngân hàng HTX, mã PIN/mật khẩu ví | **Chủ shop tự gõ** (Claude không nhập số tài khoản) |
 | Đăng sản phẩm, ảnh, video, mô tả, phân loại, giá | **Claude** |
 | Gắn link 2 shop lên website + tiểu sử các kênh | **Claude** (sau khi shop được duyệt) |
@@ -22,7 +22,7 @@ Tài khoản dùng chung cho cả 2 sàn: **thehungorganic@gmail.com**. Chữ, g
 | 1 | Số điện thoại cho shop mới (Shopee bắt buộc số **chưa dùng** cho shop cam cũ; TikTok Shop dùng chung được) | |
 | 2 | Địa chỉ lấy hàng (kho): ghi đúng như nhà xe/bưu tá tới lấy. Mặc định: Thôn Liên Lạc, xã Vũ Lăng, Lạng Sơn | |
 | 3 | Tên + SĐT người giao hàng cho bưu tá ở kho | |
-| 4 | Người đại diện đứng tên trên sàn: GĐ **Hà Quang Chiến** (đúng giấy HTX)? Anh ấy có mặt để chụp CCCD + quét mặt không? | |
+| 4 | Người đại diện đứng tên trên sàn: **Nông Thị Hương**, Chủ tịch hội đồng quản trị (theo giấy chứng nhận HTX). Người đại diện có mặt để chụp CCCD + quét mặt không? | |
 | 5 | HTX đã có tài khoản ngân hàng **đứng tên Hợp tác xã Thế Hưng Organic** chưa? Ngân hàng nào? | |
 | 6 | Bản tự công bố 01/2026/THOC (có dấu đỏ): chụp/scan gửi vào `Tài Liệu Công Ty/` | |
 | 7 | Cân nặng thật khi đã gói (kèm hộp + lớp bọc ngoài): hộp 500g ___ g · hộp 1kg ___ g · túi 0,5kg ___ g · túi 1kg ___ g · túi 2kg ___ g | |
@@ -39,7 +39,7 @@ Tài khoản dùng chung cho cả 2 sàn: **thehungorganic@gmail.com**. Chữ, g
 | Mã số doanh nghiệp / mã số thuế | 4900951365 |
 | Địa chỉ đăng ký | Thôn Liên Lạc, xã Vũ Lăng, tỉnh Lạng Sơn |
 | Giấy phép kinh doanh (ảnh/PDF) | `Tài Liệu Công Ty/GCN HTX Thế Hưng.pdf` |
-| Người đại diện pháp luật | Hà Quang Chiến — CCCD + ảnh + quét mặt: **chủ shop/GĐ tự làm** |
+| Người đại diện pháp luật | Nông Thị Hương (Chủ tịch hội đồng quản trị) — CCCD + ảnh + quét mặt: **người đại diện tự làm** |
 | Tên cửa hàng | `Thế Hưng Organic` |
 | Ảnh đại diện | `content/kenh_assets/logo-tron/` (bản tròn) |
 | Ngành hàng chính | Thực phẩm & Đồ uống → thực phẩm khô / bột các loại |

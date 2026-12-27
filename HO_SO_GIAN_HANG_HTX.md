@@ -30,7 +30,7 @@ Túi 5kg/10kg chưa đưa lên sàn (chưa có giá).
 | Giấy chứng nhận cơ sở đủ điều kiện ATTP số 98/2026 | ✅ | `Tài Liệu Công Ty/2026.11. cap GCN co so du dieu kien ATTP ....pdf` |
 | Phiếu kiểm nghiệm 519.26/PKN-KHSS | ✅ | `Tài Liệu Công Ty/Phieu ket qua kiem nghiem.pdf` |
 | Bản tự công bố sản phẩm 01/2026/THOC | ⚠️ **chưa thấy file**, cần chụp/scan có dấu đỏ | |
-| **CCCD 2 mặt của người đại diện pháp luật HTX** (Giám đốc Hà Quang Chiến) | ⚠️ cần xin | sàn có thể bắt quét mặt chính người này |
+| **CCCD 2 mặt của người đại diện pháp luật HTX** (Nông Thị Hương, Chủ tịch hội đồng quản trị, theo giấy chứng nhận HTX) | ⚠️ cần xin | sàn có thể bắt quét mặt chính người này |
 | **Tài khoản ngân hàng đứng tên HTX** | ⚠️ cần kiểm tra | sàn trả tiền vào tài khoản trùng tên người bán |
 | Số điện thoại + email **chưa dùng cho shop Shopee cũ** | ⚠️ | gợi ý: thehungorganic@gmail.com |
 
