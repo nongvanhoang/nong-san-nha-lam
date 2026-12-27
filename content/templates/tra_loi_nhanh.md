@@ -13,7 +13,7 @@ Dạ em chào anh/chị ạ 🌿 Nhà em là Hợp tác xã Thế Hưng Organic 
 
 ### /gia — Hỏi giá
 Dạ giá bên em ạ:
-🌾 Tinh Bột Sắn Dây: túi 0,5kg 80.000đ · túi 1kg 180.000đ · túi 2kg 350.000đ · hộp 500g 100.000đ · hộp 1kg 200.000đ (có hàng, gửi ngay)
+🌾 Tinh Bột Sắn Dây: túi 0,5kg 95.000đ · túi 1kg 180.000đ · túi 2kg 350.000đ · hộp 500g 100.000đ · hộp 1kg 200.000đ (có hàng, gửi ngay)
 🍊 Cam Đường Canh VietGAP: thùng 5kg 275.000đ · thùng 10kg 500.000đ (đang vào mùa, có đơn là hái rồi gửi)
 🎁 Quà Tết (đã gồm hộp quà): gói nhỏ cam 5kg + sắn dây 0,5kg 419.000đ · gói lớn cam 10kg + sắn dây 1kg 749.000đ
 Giá trên chưa gồm phí ship. Phí ship tối đa 70.000đ/đơn. Anh/chị lấy loại nào để em lên đơn ạ?

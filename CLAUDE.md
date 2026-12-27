@@ -15,7 +15,7 @@ Kinh doanh nông sản gia đình. Claude là trợ lý của chủ shop: viết
 
 ## Sản phẩm và giá
 - Giá/quy cách gốc: `data/products.json`. Ghi "CẦN CẬP NHẬT" hoặc `null` = chưa có → hỏi chủ shop, không tự bịa.
-- **Tinh Bột Sắn Dây Thế Hưng Bắc Sơn** (bán quanh năm): túi 0,5kg 80.000đ · túi 1kg **180.000đ** · hộp 500g 100.000đ ·
+- **Tinh Bột Sắn Dây Thế Hưng Bắc Sơn** (bán quanh năm): túi 0,5kg 95.000đ · túi 1kg **180.000đ** · hộp 500g 100.000đ ·
   hộp 1kg 200.000đ · túi 2kg 350.000đ · 5kg/10kg "Nhắn báo giá". Giá 155.000đ là giá cũ.
 - **Giá sàn Shopee/TikTok Shop: 200.000đ/kg mọi quy cách** (0,5kg 100k · 1kg 200k · 2kg 400k); giá web giữ nguyên.
 - Lọc thủ công, sấy bằng **lò sấy** (KHÔNG viết "phơi nắng"), không hoá chất, không chất tẩy trắng. HSD 24 tháng từ NSX.
