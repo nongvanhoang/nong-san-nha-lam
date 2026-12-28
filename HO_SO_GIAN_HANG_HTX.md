@@ -168,6 +168,8 @@ Còn thiếu: ảnh túi 0,5kg và túi 1kg thật (đang để trống ảnh ph
 
 **Combo cam biếu Tết (đăng 28/12/2026)**: 2/3/4 thùng × 5kg, kho 30/20/10 mỗi shop, cân khai 10.500/15.500/20.500g, kích thước 28×42×32/48/64cm, chỉ giao Hàng Cồng Kềnh, có video vườn. Shopee cũ ID 47423895258: 590k/885k/1.180k. Shopee HTX ID 47873950170: 620k/930k/1.240k. Ảnh: `docs/assets/shopee/cam/bieu-tet/`, dựng lại bằng `scripts/tao_anh_cam_bieu_tet.py`.
 
+**Combo 2 thùng × 5kg trên TikTok Shop (28/12/2026)**: 620k, kho 30 mỗi shop, 10.500g, 42×28×32cm, hoa hồng 5%. Shop "Cam Đường Canh Thế Hưng" ID 1739420941792347181, shop "Thế Hưng Organic" ID 1739420935543096980 (cả hai lên kệ 28/12), shop "Cam Đường Canh TH" ID 1739421046442067787 (gửi duyệt 28/12). Ảnh: `docs/assets/shopee/cam/combo-2/`, dựng lại bằng `scripts/tao_anh_cam_combo2_tiktok.py`.
+
 **Trả lời nhanh cam (Shopee HTX, ĐÃ cài 21/12/2026)**: nhóm "Cam Đường Canh - câu hỏi thường gặp", 9 câu: giá · loại quả · nguồn gốc · VietGAP · gửi hàng 1-2 ngày · bảo quản · cam dập · quà Tết trước 26/1/2027 · từ 30kg báo giá. Tin chào tự động đã thêm cam. Đổi giá cam thì sửa câu 1; hết mùa thì TẮT nhóm này và bỏ cam khỏi tin chào. Giới thiệu shop bản có cam (mục 3): ĐÃ thay trên Shopee 21/12/2026.
 
 **Ảnh bìa shop**: `docs/assets/shopee/htx/bia-shop-1200x600.jpg` (Shopee, trang trí shop) · ảnh đại diện: `content/kenh_assets/logo-tron/logo-tron-day-du-1080.png`.
