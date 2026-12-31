@@ -172,6 +172,19 @@ Còn thiếu: ảnh túi 0,5kg và túi 1kg thật (đang để trống ảnh ph
 
 **Trả lời nhanh cam (Shopee HTX, ĐÃ cài 21/12/2026)**: nhóm "Cam Đường Canh - câu hỏi thường gặp", 9 câu: giá · loại quả · nguồn gốc · VietGAP · gửi hàng 1-2 ngày · bảo quản · cam dập · quà Tết trước 26/1/2027 · từ 30kg báo giá. Tin chào tự động đã thêm cam. Đổi giá cam thì sửa câu 1; hết mùa thì TẮT nhóm này và bỏ cam khỏi tin chào. Giới thiệu shop bản có cam (mục 3): ĐÃ thay trên Shopee 21/12/2026.
 
+**Cam chia 2 loại (chủ chốt 31/12/2026)**: "Quả Vừa Đều" giữ giá cũ; "Quả Bi Đều, size ~10q/kg" cao hơn 10.000đ/kg.
+| Shop | Quả Vừa | Quả Bi |
+|---|---|---|
+| TikTok "Thế Hưng Organic" | 1739368100982589076 · 310k/600k | 1739467481721964180 · 360k/700k |
+| TikTok "Cam Đường Canh Thế Hưng" | 1739400479345378349 | 1739467618752627757 · 360k/700k |
+| TikTok "Cam Đường Canh TH" | 1739407536867084107 · 310k/600k | 1739467693753730891 · 360k/700k |
+| Shopee cũ | 52853545836 · 295k/570k/1.130k | không bán |
+| Shopee HTX | không bán | 42237905883 · 360k/700k/1.350k |
+
+- Shopee: KHÔNG đăng cùng một loại cam ở cả hai shop (Shopee xoá vì trùng lặp nhiều tài khoản). Mỗi shop một loại.
+- TikTok chỉ bán thùng 5kg và 10kg. Hoa hồng 5%, không cho mẫu.
+- Ảnh: `docs/assets/shopee/cam/loai1-vua-bi/`, dựng lại bằng `scripts/tao_anh_cam_2_loai.py <thư mục>`.
+
 **Ảnh bìa shop**: `docs/assets/shopee/htx/bia-shop-1200x600.jpg` (Shopee, trang trí shop) · ảnh đại diện: `content/kenh_assets/logo-tron/logo-tron-day-du-1080.png`.
 
 ---
