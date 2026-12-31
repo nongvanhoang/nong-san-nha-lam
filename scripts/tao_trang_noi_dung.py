@@ -93,6 +93,7 @@ def nav(f, en_href="en/index.html"):
         <li><a href="cam-duong-canh.html">Cam Đường Canh</a></li>
         <li><a href="qua-tet-2027.html">Quà Tết 2027</a></li>
         <li><a href="mua-si-san-day.html">Mua sỉ sắn dây</a></li>
+        <li><a href="bao-gia-si.html">Nhận báo giá sỉ</a></li>
         <li><a href="cam-nang.html">Cẩm nang</a></li>
         <li><a href="ve-chung-toi.html">Về chúng tôi</a></li>
         <li><a href="dat-truoc.html">Đặt hàng</a></li>
@@ -118,7 +119,7 @@ FOOT = """
         </ul>
       </div>
       <ul><li><b>Sản phẩm</b></li><li><a href="san-day.html">Tinh Bột Sắn Dây</a></li><li><a href="cam-duong-canh.html">Cam Đường Canh</a></li><li><a href="qua-tet-2027.html">Quà Tết 2027</a></li><li><a href="mua-si-san-day.html">Mua sỉ sắn dây</a></li></ul>
-      <ul><li><b>Mua hàng</b></li><li><a href="dat-truoc.html">Đặt hàng</a></li><li><a href="giao-hang-doi-tra.html">Giao hàng &amp; đổi trả</a></li><li><a href="https://shopee.vn/shop/1700409288" target="_blank" rel="noopener">Shopee (cam)</a></li><li><a href="https://shopee.vn/shop/1939316990" target="_blank" rel="noopener">Shopee (sắn dây)</a></li><li><a href="https://www.facebook.com/thehungorganic" target="_blank" rel="noopener">Facebook</a></li><li><a href="https://www.youtube.com/@thehungorganic" target="_blank" rel="noopener">YouTube</a></li><li><a href="https://www.linkedin.com/company/144201878/" target="_blank" rel="noopener">LinkedIn</a></li></ul>
+      <ul><li><b>Mua hàng</b></li><li><a href="dat-truoc.html">Đặt hàng</a></li><li><a href="giao-hang-doi-tra.html">Giao hàng &amp; đổi trả</a></li><li><a href="bao-gia-si.html">Báo giá sỉ</a></li><li><a href="https://shopee.vn/shop/1700409288" target="_blank" rel="noopener">Shopee (cam)</a></li><li><a href="https://shopee.vn/shop/1939316990" target="_blank" rel="noopener">Shopee (sắn dây)</a></li><li><a href="https://www.facebook.com/thehungorganic" target="_blank" rel="noopener">Facebook</a></li><li><a href="https://www.youtube.com/@thehungorganic" target="_blank" rel="noopener">YouTube</a></li><li><a href="https://www.linkedin.com/company/144201878/" target="_blank" rel="noopener">LinkedIn</a></li></ul>
       <ul><li><b>Tìm hiểu</b></li><li><a href="ve-chung-toi.html">Về chúng tôi</a></li><li><a href="cam-nang.html">Cẩm nang</a></li><li><a href="index.html#faq">Hỏi đáp</a></li></ul>
     </div>
     <div class="legal"><p>© Hợp tác xã Thế Hưng Organic (THOC), Thôn Liên Lạc, xã Vũ Lăng, Lạng Sơn · Mã số HTX 4900951365</p><a href="#main">Lên đầu trang ↑</a></div>
@@ -629,7 +630,7 @@ def p_si():
     <h2>Cách đặt sỉ</h2>
     <ol class="howsteps">
       <li>Nhắn Zalo <a href="https://zalo.me/0979502000">0979 502 000</a> số lượng bạn cần mỗi lần và địa chỉ nhận.</li>
-      <li>Nhà mình báo giá theo số lượng và phí ship.</li>
+      <li>Nhà mình báo giá theo số lượng và phí ship. Không tiện nhắn thì <a href="bao-gia-si.html?hang=san-day">điền phiếu báo giá sỉ</a>.</li>
       <li>Muốn thử trước: đặt túi 0,5kg ({P05}) để kiểm tra chất bột.</li>
     </ol>
     <h2>Hỏi nhanh</h2>
