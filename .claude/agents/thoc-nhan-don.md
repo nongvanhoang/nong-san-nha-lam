@@ -27,7 +27,7 @@ Python: `C:/Users/Admin/AppData/Local/Python/bin/python.exe` (lệnh `python`/`p
 JSON cho `ghi_don.py` (xem đầu file script):
 `{"customer","phone","address","channel","date","thanh_toan","phi_ship","hen_giao","note","items":[{"san_pham":"cam|san_day","goi":"thùng 10kg","so_goi":2,"gia_moi_goi":...}]}`
 
-- **channel**: zalo · facebook · offline (gọi điện/mua tại nhà) · shopee · tiktok · lazada. Web đặt trước → `zalo` nếu chốt qua Zalo.
+- **channel**: zalo · facebook · offline (gọi điện/mua tại nhà) · shopee · tiktok · lazada. Đơn trên web (mã WEB-…) **tự vào sổ** qua `scripts/keo_don_web.py` (kênh `web`), KHÔNG ghi lại tay kể cả khi khách dán tin đơn đó sang Zalo. Chỉ ghi tay khi đơn web có gói sắn dây 5kg/10kg đã chốt giá: thêm `"channel":"web","ma_don":"WEB-…"`.
 - **thanh_toan**: cod (thu hộ) · chuyen_khoan (chờ khách chuyển) · da_tra (đã nhận tiền) · san (đơn sàn).
 - **Giá**:
   - Zalo/Facebook/điện thoại: để trống `gia_moi_goi` → script lấy từ `data/products.json` (giá web).

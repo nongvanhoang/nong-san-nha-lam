@@ -9,7 +9,7 @@ Dùng cho agent "thoc-nhan-don": đọc tin nhắn Zalo/ảnh chụp -> dựng J
 JSON:
 {
   "customer": "Chị Lan", "phone": "09xx", "address": "số nhà, xã/phường, tỉnh",
-  "channel": "zalo",                 # facebook|zalo|shopee|lazada|tiktok|offline
+  "channel": "zalo",                 # facebook|zalo|shopee|lazada|tiktok|offline|web
   "date": "2026-12-24",              # bỏ trống = hôm nay
   "thanh_toan": "cod",               # cod|chuyen_khoan|da_tra|san
   "phi_ship": "khach_tra",           # khach_tra|shop_tra|freeship_san (không bắt buộc)
@@ -21,7 +21,7 @@ JSON:
   ]
 }
 - Sổ luôn quy ra kg: 2 thùng 10kg -> qty 20 kg, đơn giá = giá mỗi gói / 10.
-- Thiếu gia_moi_goi: kênh zalo/facebook/offline lấy giá trong data/products.json;
+- Thiếu gia_moi_goi: kênh zalo/facebook/offline/web lấy giá trong data/products.json;
   kênh sàn (shopee/tiktok/lazada) BẮT BUỘC ghi giá (giá sàn khác giá web).
 - Trùng (cùng khách + cùng ngày + cùng món) thì dừng, trừ khi thêm --cho-trung.
 """
@@ -65,6 +65,9 @@ def gia_web(product_id: str, goi: str):
             continue
         for v in p.get("variants", []):
             pk = v.get("package", "")
+            if ("quả bi" in pk.lower()) != ("bi" in goi.lower().split()):  # cam không ghi cỡ thì hiểu là Quả Vừa
+                continue
+            pk = pk.split(", ")[-1]  # "Quả Vừa, thùng 5kg" -> "thùng 5kg"
             try:
                 if pk.lower().split()[0] == loai and abs(kg_cua_goi(pk) - kg) < 1e-9:
                     return v.get("price_vnd")

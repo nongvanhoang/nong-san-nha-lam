@@ -24,7 +24,7 @@ def vnd(n):
 
 
 P05, P1 = vnd(PRICE["túi 0.5kg"]), vnd(PRICE["túi 1kg"])
-C5, C10 = vnd(PRICE["thùng 5kg"]), vnd(PRICE["thùng 10kg"])
+C5, C10 = vnd(PRICE["Quả Vừa, thùng 5kg"]), vnd(PRICE["Quả Vừa, thùng 10kg"])
 DATE = "2026-10-25"
 
 ARTICLES = [  # (file, tiêu đề ngắn, mô tả 1 câu, ảnh)
@@ -186,8 +186,8 @@ def buy_sd(title="Mua Tinh Bột Sắn Dây", big=False):
 
 
 def buy_cam():
-    rows = [var_row("cam5", "Thùng 5kg", "Đang vào mùa, hái theo đơn", PRICE["thùng 5kg"]),
-            var_row("cam10", "Thùng 10kg", "Đang vào mùa, hái theo đơn", PRICE["thùng 10kg"])]
+    rows = [var_row("cam5", "Thùng 5kg", "Đang vào mùa, hái theo đơn", PRICE["Quả Vừa, thùng 5kg"]),
+            var_row("cam10", "Thùng 10kg", "Đang vào mùa, hái theo đơn", PRICE["Quả Vừa, thùng 10kg"])]
     return f"""
   <section id="mua" aria-labelledby="t-mua">
     <div class="wrap" style="max-width:780px">
@@ -435,8 +435,8 @@ def p_about():
 
 SHIP_QA = [
     ("Giao hàng mất bao lâu?", "Giao toàn quốc qua đơn vị vận chuyển, thường 2–5 ngày tuỳ khu vực (nội thành nhanh hơn, vùng xa lâu hơn)."),
-    ("Phí ship tính thế nào?", "Theo bảng giá của đơn vị vận chuyển, tuỳ khối lượng và nơi nhận, tối đa 70.000đ một đơn. Nhà mình báo phí ship trước, bạn đồng ý rồi mới gửi hàng."),
-    ("Thanh toán thế nào?", "Gửi phiếu đặt hàng chưa phải trả tiền. Nhà mình nhắn hoặc gọi xác nhận đơn, báo phí ship và cách thanh toán trước khi giao."),
+    ("Phí ship tính thế nào?", "Cam tính theo thùng 5kg / 10kg: Lạng Sơn 40.000đ / 65.000đ, miền Bắc 50.000đ / 80.000đ, miền Trung và miền Nam 55.000đ / 100.000đ. Tinh Bột Sắn Dây và hộp quà Tết: nhà mình báo phí khi gọi xác nhận, đơn sắn dây tối đa 70.000đ."),
+    ("Thanh toán thế nào?", "Trả tiền khi nhận hàng (COD) hoặc chuyển khoản, bạn chọn lúc đặt. Đặt hàng chưa phải trả tiền, nhà mình gọi xác nhận đơn rồi mới gửi."),
     ("Được đổi trả trong trường hợp nào?", "Vì là thực phẩm nên không nhận đổi trả hàng đã mở hoặc đã dùng. Hàng hư hỏng do vận chuyển, giao sai loại hoặc số lượng, hoặc lỗi sản xuất thì được đổi mới hoặc hoàn tiền."),
     ("Cần làm gì khi nhận hàng bị hư?", "Quay video lúc mở hàng và báo qua Zalo 0979 502 000 trong vòng 24 giờ kể từ khi nhận. Nhà mình xem video rồi gửi bù hoặc hoàn tiền phần bị hư."),
     ("Cam bị dập vài quả có được đổi không?", "Có. Cam là trái tươi, đi xa dễ dập. Bạn chụp hoặc quay lại số quả hư khi mở thùng, báo trong 24 giờ, nhà mình gửi bù ở lần giao sau hoặc hoàn tiền tương ứng."),
@@ -452,12 +452,13 @@ def p_ship():
     <ul>
       <li><strong>Phạm vi:</strong> giao toàn quốc qua đơn vị vận chuyển. Cam Đường Canh hiện chỉ giao trong nước.</li>
       <li><strong>Thời gian:</strong> thường 2–5 ngày tuỳ khu vực.</li>
-      <li><strong>Phí ship:</strong> theo bảng giá đơn vị vận chuyển, tối đa 70.000đ một đơn, báo trước khi bạn xác nhận đơn.</li>
+      <li><strong>Phí ship cam</strong> (mỗi thùng 5kg / 10kg): Lạng Sơn 40.000đ / 65.000đ, miền Bắc 50.000đ / 80.000đ, miền Trung và miền Nam 55.000đ / 100.000đ.</li>
+      <li><strong>Phí ship sắn dây và hộp quà Tết:</strong> nhà mình báo khi gọi xác nhận đơn, đơn sắn dây tối đa 70.000đ.</li>
       <li><strong>Cam Đường Canh:</strong> chỉ giao trong mùa thu hoạch (khoảng tháng 11 âm lịch đến tháng 1 năm sau). Đặt trước thì nhà mình hẹn ngày giao khi xác nhận đơn.</li>
     </ul>
 
     <h2>Thanh toán</h2>
-    <p>Gửi phiếu đặt hàng chưa phải trả tiền. Nhà mình nhắn hoặc gọi xác nhận đơn, báo phí ship và cách thanh toán, bạn đồng ý rồi mới gửi hàng.</p>
+    <p>Trả tiền khi nhận hàng (COD) hoặc chuyển khoản, bạn chọn lúc đặt. Đặt hàng chưa phải trả tiền: nhà mình gọi xác nhận đơn và phí ship, bạn đồng ý rồi mới gửi hàng.</p>
 
     <h2>Đổi trả và hoàn tiền</h2>
     <p>Vì là thực phẩm, nhà mình <strong>không nhận đổi trả hàng đã mở hoặc đã dùng</strong>. Các trường hợp sau được <strong>đổi mới hoặc hoàn tiền</strong>:</p>

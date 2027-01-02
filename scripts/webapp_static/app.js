@@ -5,6 +5,7 @@ const CHANNEL_LABELS = {
   lazada: "Lazada",
   tiktok: "TikTok Shop",
   offline: "Trực tiếp / offline",
+  web: "Website",
 };
 
 const fmtVnd = (n) => Number(n).toLocaleString("vi-VN") + "đ";

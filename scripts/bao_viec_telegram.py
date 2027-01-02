@@ -19,6 +19,7 @@ from datetime import date
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
+from keo_don_web import keo  # noqa: E402
 from nsn_core import BASE_DIR, DATA_DIR, ORDERS_CSV, load_rows, parse_date  # noqa: E402
 from phieu_viec_ngay import luu_phieu, tao_phieu  # noqa: E402
 
@@ -58,6 +59,18 @@ def main():
     ap.add_argument("--thu", action="store_true")
     a = ap.parse_args()
     today = date.today()
+    web = []
+    try:  # chép đơn web vào sổ trước khi lập phiếu; lỗi mạng thì vẫn gửi tin việc như thường
+        kq = keo(a.thu)
+        if kq["cho_goi"]:
+            web.append(f"🧾 {kq['cho_goi']} đơn web chưa gọi khách (xem bảng Đơn hàng web trong Notion)")
+        if kq["cho_gia"]:
+            web.append(f"🧾 {len(kq['cho_gia'])} đơn web chờ báo giá gói lớn, chưa vào sổ")
+        if kq["loi"]:
+            web.append(f"⚠️ {len(kq['loi'])} đơn web chưa vào sổ được, hỏi Claude \"kiểm tra đơn web\"")
+    except Exception as e:
+        print("Lỗi kéo đơn web:", e)
+        web.append("⚠️ Sáng nay chưa đọc được đơn web, xem bảng Đơn hàng web trong Notion.")
     noi_dung, so = tao_phieu()
     duong_dan = luu_phieu(noi_dung)
 
@@ -67,10 +80,11 @@ def main():
         for k, v in so["kg"].items():
             L.append(f"• Cần {'hái' if k == 'Cam' else 'lấy'} {k}: {v:g} kg")
         if so["thu_ho"]:
-            L.append(f"• Tiền thu hộ đơn Zalo: {so['thu_ho']:,.0f}đ")
+            L.append(f"• Tiền thu hộ đơn Zalo/web: {so['thu_ho']:,.0f}đ")
         L.append(f"• Chi tiết + địa chỉ: mở {duong_dan} trên máy, hoặc hỏi Claude \"phiếu việc hôm nay\"")
     else:
         L.append("• Sổ không có đơn chờ gửi.")
+    L += web
 
     gan_nhat = max((parse_date(r.get("date")) for r in load_rows(ORDERS_CSV) if r.get("date")), default=None)
     if today.month in (11, 12, 1) and (gan_nhat is None or (today - gan_nhat).days >= 3):
