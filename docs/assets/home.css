@@ -359,6 +359,12 @@ section{padding-block:clamp(64px,9vw,112px)}
 .lines li{display:flex;justify-content:space-between;gap:12px}
 .lines li span:last-child{font-weight:600;white-space:nowrap}
 .lines .empty{color:var(--muted)}
+.them{display:grid;grid-template-columns:52px 1fr auto;align-items:center;gap:12px;margin-top:14px;padding:10px;border-radius:var(--r-sm);background:var(--green-l)}
+.them[hidden]{display:none}
+.them img{width:52px;height:52px;border-radius:10px;object-fit:cover}
+.them p{margin:0;font-size:14px;line-height:1.35;color:var(--muted)}
+.them b{display:block;color:var(--ink);font-size:15px}
+.them button{min-height:44px;padding:0 16px;border:0;border-radius:999px;background:var(--green);color:#fff;font:600 15px/1 var(--sans);cursor:pointer}
 .total{display:flex;justify-content:space-between;align-items:baseline;margin-top:16px;padding-top:16px;border-top:1.5px solid var(--line);font-weight:600}
 .total b{font:600 1.7rem/1 var(--serif);color:var(--green-d)}
 .osum .note{font-size:14px;color:var(--muted);margin-top:8px}

@@ -138,6 +138,11 @@
       <aside class="panel osum" aria-labelledby="t-sum">
         <h2 id="t-sum"><span class="n">3</span>Kiểm tra &amp; đặt hàng</h2>
         <ul class="lines" id="sumLines" aria-live="polite"><li class="empty">Chưa chọn hàng nào</li></ul>
+        <div class="them" id="them" hidden>
+          <img src="assets/v2/sd-tui-640.webp" alt="" width="52" height="52" loading="lazy">
+          <p id="themText" aria-live="polite"></p>
+          <button type="button" id="themBtn"></button>
+        </div>
         <div class="total"><span id="sumLabel">Tạm tính</span><b id="sumTotal">0đ</b></div>
         <p class="note" id="shipNote"></p>
         <!-- Phí ship cam mỗi thùng. Trang này và chương trình nhận đơn (TongQuan/don_web_thoc) cùng đọc bảng này; khoá ls/bac/nam khớp data-vung ở ô tỉnh. -->
@@ -274,6 +279,23 @@
     return r.coCam && !vung() ? "chọn tỉnh để tính" : "báo khi gọi";
   }
 
+  // Mời thêm 1 túi sắn dây khi khách chọn cam mà chưa có sắn dây / hộp quà. Giá đọc từ chính món sd05 ở mục 1. Không tự thêm.
+  var THEM = "sd05", daThem = false;
+  function moiThem(r){
+    var khac = r.list.some(function(c){ return c.id !== THEM && !/^(cam|bi)/.test(c.id); });
+    daThem = daThem && qty[THEM] > 0;
+    $("them").hidden = sent || !r.coCam || khac || (qty[THEM] > 0 && !daThem);
+    var chu = daThem ? "<b>Đã thêm túi sắn dây 0,5kg</b>" :
+      "<b>Thêm túi sắn dây 0,5kg, " + vnd(Number(document.querySelector('[data-id="' + THEM + '"]').dataset.price)) + "?</b> Phí ship sắn dây nhà mình báo khi gọi.";
+    if ($("themText").innerHTML !== chu) $("themText").innerHTML = chu;
+    $("themBtn").textContent = daThem ? "Bỏ ra" : "Thêm";
+    $("themBtn").setAttribute("aria-label", daThem ? "Bỏ túi sắn dây 0,5kg ra" : "Thêm túi sắn dây 0,5kg");
+  }
+  $("themBtn").addEventListener("click", function(){
+    daThem = !daThem; qty[THEM] = daThem ? 1 : 0; render();
+    if (daThem && window.thocTrack) thocTrack("them-san-day");
+  });
+
   function render(){
     items.forEach(function(el){
       var n = qty[el.dataset.id];
@@ -281,6 +303,7 @@
       el.classList.toggle("on", n > 0);
     });
     var r = tinh(), box = $("sumLines");
+    moiThem(r);
     box.innerHTML = "";
     if (!r.list.length) box.innerHTML = '<li class="empty">Chưa chọn hàng nào</li>';
     r.list.forEach(function(c){ box.appendChild(line(c.n + " × " + c.name, c.price === null ? "báo giá sau" : vnd(c.price * c.n))); });
@@ -397,7 +420,7 @@
   }
 
   function xong(f, r, msg, via){
-    $("sendBox").hidden = true; $("sendBox").style.display = "none"; $("again").hidden = true;
+    $("them").hidden = true; $("sendBox").hidden = true; $("sendBox").style.display = "none"; $("again").hidden = true;
     $("doneTitle").textContent = "Đã nhận đơn " + ma;
     $("doneMain").textContent = "Cảm ơn " + f.ten + "! Nhà mình sẽ gọi số " + f.sdt + " để xác nhận đơn" + (r.choShip || r.choGia ? " và báo phần phí còn lại" : "") + " trước khi gửi hàng." +
       (via === "zalo" ? " Nếu đã mở Zalo, bạn giữ ngón tay vào ô chat, chọn Dán rồi gửi; không gửi cũng không sao, đơn đã được nhận." : "");
