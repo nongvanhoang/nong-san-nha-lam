@@ -211,9 +211,9 @@
   var NHAN_DON = "https://thoc-don.pages.dev/don";
   var ZALO = "https://zalo.me/0979502000";
   var WA = "https://wa.me/84363589920";
-  // Mã QR chuyển khoản: điền tài khoản của HTX là tự hiện, vd { nh: "vietcombank", stk: "0123456789", ten: "HTX THE HUNG ORGANIC" }.
-  // null = chưa bật, trang báo khách là nhà mình gửi số tài khoản khi gọi.
-  var TAI_KHOAN = null;
+  // Mã QR chuyển khoản: chủ cho dùng tạm tài khoản này từ 2/1/2027, sau đổi sang tài khoản HTX.
+  // nh = mã ngân hàng ở vietqr.io, hien = tên hiện cho khách. null = tắt, trang báo khách là nhà mình gửi số tài khoản khi gọi.
+  var TAI_KHOAN = { nh: "vietinbank", hien: "VietinBank", stk: "199401899999", ten: "NONG VAN HOANG" };
   var NHO = "thocDonGanNhat";
   var MAX = 50;
   var $ = function(id){ return document.getElementById(id); };
@@ -405,7 +405,7 @@
     if (f.tt === "ck"){
       q.hidden = false;
       if (TAI_KHOAN && r.du){
-        q.textContent = "Chuyển khoản " + vnd(r.tong) + " tới " + TAI_KHOAN.stk + " (" + TAI_KHOAN.ten + "), nội dung " + ma + ". Bạn có thể chờ nhà mình gọi xác nhận rồi hãy chuyển.";
+        q.textContent = "Chuyển khoản " + vnd(r.tong) + " tới " + TAI_KHOAN.hien + " " + TAI_KHOAN.stk + " (" + TAI_KHOAN.ten + "), nội dung " + ma + ". Bạn có thể chờ nhà mình gọi xác nhận rồi hãy chuyển.";
         var im = new Image(); im.alt = "Mã QR chuyển khoản " + vnd(r.tong);
         im.src = "https://img.vietqr.io/image/" + TAI_KHOAN.nh + "-" + TAI_KHOAN.stk + "-compact2.png?amount=" + r.tong + "&addInfo=" + encodeURIComponent(ma) + "&accountName=" + encodeURIComponent(TAI_KHOAN.ten);
         q.appendChild(im);
