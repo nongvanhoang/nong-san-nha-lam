@@ -143,6 +143,7 @@
         <ul class="trust">
           <li class="s"><svg width="16" height="16"><use href="#st"/></svg>Cam Đường Canh 4,85/5 từ 106 đánh giá Shopee mùa trước</li>
           <li><svg width="16" height="16"><use href="#ck"/></svg>Gửi phiếu chưa phải thanh toán. Nhà mình nhắn lại xác nhận đơn và phí ship</li>
+          <li><svg width="16" height="16"><use href="#ck"/></svg>Thông tin chỉ dùng để giao hàng, lưu trong phần mềm HubSpot (máy chủ tại Hoa Kỳ). Muốn xoá, nhắn hello@thehungorganic.com</li>
           <li><svg width="16" height="16"><use href="#ck"/></svg>Đổi mới hoặc hoàn tiền nếu hàng hư do vận chuyển (quay video lúc mở hàng, báo trong 24 giờ)</li>
         </ul>
       </aside>
@@ -184,14 +185,13 @@
 </footer>
 
 <script src="assets/track.js"></script>
+<script src="assets/phieu.js"></script>
 <script>
 (function(){
   "use strict";
   var ZALO = "https://zalo.me/0979502000";
   var WA = "https://wa.me/84363589920";
   var EMAIL = "hello@thehungorganic.com";
-  // Bản sao phiếu gửi về email (FormSubmit) — để không mất đơn khi khách quên dán vào Zalo.
-  var MAIL_COPY = "https://formsubmit.co/ajax/" + EMAIL;
   var MAX = 50;
   var qty = {};
   var items = Array.prototype.slice.call(document.querySelectorAll(".item"));
@@ -281,14 +281,11 @@
   }
 
   function mailCopy(f, msg, via){
-    if (!window.fetch || form._honey.value) return;
-    fetch(MAIL_COPY, {
-      method: "POST",
-      headers: { "Content-Type": "application/json", "Accept": "application/json" },
-      body: JSON.stringify({ _subject: "Phiếu đặt hàng web — " + f.name + " — " + f.phone, _template: "box", _captcha: "false", "Gửi qua": via, "Phiếu": msg })
-    }).then(function(r){ return r.json(); }).then(function(j){
-      if (j && (j.success === true || j.success === "true")) document.getElementById("doneMail").hidden = false;
-    }).catch(function(){});
+    // Bản sao phiếu vào HubSpot, để không mất đơn khi khách quên dán vào Zalo.
+    if (!window.fetch || !window.thocPhieu || form._honey.value) return;
+    thocPhieu({ loai: "Đặt hàng web", ten: f.name, sdt: f.phone, noidung: "Gửi qua: " + via + "\n" + msg }).then(function(ok){
+      if (ok) document.getElementById("doneMail").hidden = false;
+    });
   }
 
   var form = document.getElementById("orderForm");

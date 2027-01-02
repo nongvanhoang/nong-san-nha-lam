@@ -483,7 +483,7 @@ def p_ship():
 
 
 def p_review():
-    # Khách thật tự viết đánh giá → FormSubmit gửi về hello@. Claude chép nguyên văn vào data/testimonials.json
+    # Khách thật tự viết đánh giá → HubSpot (assets/phieu.js) báo về hello@. Claude chép nguyên văn vào data/testimonials.json
     # khi chủ shop duyệt; KHÔNG tự hiện lên web, KHÔNG gắn AggregateRating cho tới khi có đủ đánh giá thật ở đây.
     f = "viet-danh-gia.html"
     t = "Viết đánh giá"
@@ -525,7 +525,8 @@ def p_review():
       <p class="err" role="alert" style="color:#b3261e"></p>
       <div class="ok" role="status"><strong>Cảm ơn bạn!</strong> Nhà mình đã nhận được đánh giá. Nhà mình đọc từng đánh giá trước khi đăng lên web.</div>
     </form>
-    <p style="margin-top:28px"><small>Nhà mình đăng nguyên văn, không sửa chữ, cả đánh giá chưa tốt. Đánh giá chứa thông tin cá nhân, quảng cáo hoặc không liên quan sẽ không được đăng.</small></p>
+    <p style="margin-top:28px"><small>Nhà mình đăng nguyên văn, không sửa chữ, cả đánh giá chưa tốt. Đánh giá chứa thông tin cá nhân, quảng cáo hoặc không liên quan sẽ không được đăng. Đánh giá được lưu trong phần mềm quản lý khách hàng HubSpot (máy chủ tại Hoa Kỳ); muốn xoá, nhắn hello@thehungorganic.com.</small></p>
+    <script src="assets/phieu.js"></script>
     <script>
     (function(){{
       var fm = document.getElementById("rv"), err = fm.querySelector(".err"), ok = fm.querySelector(".ok"), bt = fm.querySelector("button");
@@ -533,10 +534,12 @@ def p_review():
         e.preventDefault(); err.textContent = "";
         if (!fm.san_pham.value || !fm.querySelector("input[name=so_sao]:checked") || fm.nhan_xet.value.trim().length < 5 || !fm.ten.value.trim()){{
           err.textContent = "Bạn chọn sản phẩm, số sao, viết nhận xét và tên hiển thị giúp nhà mình nhé."; return; }}
-        var data = new FormData(fm); data.append("_subject", "Đánh giá mới trên web: " + fm.san_pham.value); data.append("_template", "table");
+        if (fm._honey.value) return;
+        var nd = ["Sản phẩm: " + fm.san_pham.value, "Số sao: " + fm.querySelector("input[name=so_sao]:checked").value, "Tên hiển thị: " + fm.ten.value.trim(),
+          "SĐT: " + (fm.so_dien_thoai.value.trim() || "-"), "Đồng ý đăng lên web: " + (fm.dong_y_dang.checked ? "CÓ" : "KHÔNG"), "Nhận xét: " + fm.nhan_xet.value.trim()].join("\\n");
         bt.disabled = true; bt.textContent = "Đang gửi...";
-        fetch("https://formsubmit.co/ajax/hello@thehungorganic.com", {{ method: "POST", body: data, headers: {{ Accept: "application/json" }} }})
-          .then(function(r){{ if (!r.ok) throw 0; ok.style.display = "block"; bt.style.display = "none";
+        thocPhieu({{ loai: "Đánh giá trên web", ten: fm.ten.value.trim(), sdt: fm.so_dien_thoai.value, noidung: nd }})
+          .then(function(dc){{ if (!dc) throw 0; ok.style.display = "block"; bt.style.display = "none";
             if (window.thocTrack) thocTrack("gui-danh-gia"); }})
           .catch(function(){{ bt.disabled = false; bt.textContent = "Gửi đánh giá";
             err.innerHTML = 'Chưa gửi được. Bạn nhắn đánh giá qua <a href="https://zalo.me/0979502000">Zalo 0979 502 000</a> giúp nhà mình nhé.'; }});
@@ -808,6 +811,7 @@ def p_wholesale_en():
           <div class="field full"><label for="w-msg">Message <small>(optional)</small></label><textarea id="w-msg" name="message" placeholder="Packaging you need, intended use, timeline…"></textarea></div>
         </div>
         <p style="margin-top:18px"><button class="btn" type="submit">Send request</button></p>
+        <p style="margin-top:12px;font-size:14px;color:var(--muted)">We use your details only to answer this request. They are stored in HubSpot, our customer software (servers in the United States). To have them deleted, email us.</p>
         <p id="wstatus" role="status" aria-live="polite" style="margin-top:12px;color:var(--muted)"></p>
       </form>
     </div>
@@ -822,6 +826,7 @@ def p_wholesale_en():
     </div>
   </section>
 </main>
+<script src="../assets/phieu.js"></script>
 <script>
 (function(){{
   var f = document.getElementById("wform"), st = document.getElementById("wstatus");
@@ -834,12 +839,11 @@ def p_wholesale_en():
     }});
     if (bad){{ st.textContent = "Please fill in your name, a valid email and the destination country."; bad.focus(); return; }}
     var d = {{}}; new FormData(f).forEach(function(v, k){{ d[k] = v; }});
-    d._subject = "Export enquiry: " + d.request + " (" + d.country + ")"; d._template = "table"; d._replyto = d.email;
+    d._subject = "Export enquiry: " + d.request + " (" + d.country + ")";
     var btn = f.querySelector("button"); btn.disabled = true; st.textContent = "Sending…";
     var mail = "mailto:hello@thehungorganic.com?subject=" + encodeURIComponent(d._subject) + "&body=" + encodeURIComponent(Object.keys(d).filter(function(k){{ return k[0] !== "_"; }}).map(function(k){{ return k + ": " + d[k]; }}).join("\\n"));
-    fetch("https://formsubmit.co/ajax/hello@thehungorganic.com", {{ method: "POST", headers: {{ "Content-Type": "application/json", "Accept": "application/json" }}, body: JSON.stringify(d) }})
-      .then(function(r){{ return r.json(); }})
-      .then(function(j){{ if (String(j.success) !== "true") throw 0; f.reset(); st.innerHTML = "Thank you. Your request has been sent; we will reply by email within 2 working days."; }})
+    thocPhieu({{ loai: "Export enquiry", ten: d.name, mail: d.email.trim(), noidung: ["Request: " + d.request, "Country: " + d.country, "Company: " + (d.company || "-"), "Volume: " + (d.volume || "-"), "Message: " + (d.message || "-")].join("\\n") }})
+      .then(function(dc){{ if (!dc) throw 0; f.reset(); st.innerHTML = "Thank you. Your request has been sent; we will reply by email within 2 working days."; }})
       .catch(function(){{ st.innerHTML = 'We could not send the form. Please <a class="tlink" href="' + mail + '">email us directly</a> (your details are filled in).'; }})
       .then(function(){{ btn.disabled = false; }});
   }});

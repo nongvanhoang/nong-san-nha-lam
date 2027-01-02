@@ -154,6 +154,7 @@ b.querySelector('button').addEventListener('click',function(){b.classList.add('h
           <div class="field full"><label for="w-msg">Message <small>(optional)</small></label><textarea id="w-msg" name="message" placeholder="Packaging you need, intended use, timeline…"></textarea></div>
         </div>
         <p style="margin-top:18px"><button class="btn" type="submit">Send request</button></p>
+        <p style="margin-top:12px;font-size:14px;color:var(--muted)">We use your details only to answer this request. They are stored in HubSpot, our customer software (servers in the United States). To have them deleted, email us.</p>
         <p id="wstatus" role="status" aria-live="polite" style="margin-top:12px;color:var(--muted)"></p>
       </form>
     </div>
@@ -172,6 +173,7 @@ b.querySelector('button').addEventListener('click',function(){b.classList.add('h
     </div>
   </section>
 </main>
+<script src="../assets/phieu.js"></script>
 <script>
 (function(){
   var f = document.getElementById("wform"), st = document.getElementById("wstatus");
@@ -184,12 +186,11 @@ b.querySelector('button').addEventListener('click',function(){b.classList.add('h
     });
     if (bad){ st.textContent = "Please fill in your name, a valid email and the destination country."; bad.focus(); return; }
     var d = {}; new FormData(f).forEach(function(v, k){ d[k] = v; });
-    d._subject = "Export enquiry: " + d.request + " (" + d.country + ")"; d._template = "table"; d._replyto = d.email;
+    d._subject = "Export enquiry: " + d.request + " (" + d.country + ")";
     var btn = f.querySelector("button"); btn.disabled = true; st.textContent = "Sending…";
     var mail = "mailto:hello@thehungorganic.com?subject=" + encodeURIComponent(d._subject) + "&body=" + encodeURIComponent(Object.keys(d).filter(function(k){ return k[0] !== "_"; }).map(function(k){ return k + ": " + d[k]; }).join("\n"));
-    fetch("https://formsubmit.co/ajax/hello@thehungorganic.com", { method: "POST", headers: { "Content-Type": "application/json", "Accept": "application/json" }, body: JSON.stringify(d) })
-      .then(function(r){ return r.json(); })
-      .then(function(j){ if (String(j.success) !== "true") throw 0; f.reset(); st.innerHTML = "Thank you. Your request has been sent; we will reply by email within 2 working days."; })
+    thocPhieu({ loai: "Export enquiry", ten: d.name, mail: d.email.trim(), noidung: ["Request: " + d.request, "Country: " + d.country, "Company: " + (d.company || "-"), "Volume: " + (d.volume || "-"), "Message: " + (d.message || "-")].join("\n") })
+      .then(function(dc){ if (!dc) throw 0; f.reset(); st.innerHTML = "Thank you. Your request has been sent; we will reply by email within 2 working days."; })
       .catch(function(){ st.innerHTML = 'We could not send the form. Please <a class="tlink" href="' + mail + '">email us directly</a> (your details are filled in).'; })
       .then(function(){ btn.disabled = false; });
   });
