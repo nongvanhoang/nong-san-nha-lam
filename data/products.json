@@ -93,13 +93,23 @@
       "variants": [
         {
           "unit": "kg",
-          "package": "thùng 5kg",
-          "price_vnd": 275000
+          "package": "Quả Vừa, thùng 5kg",
+          "price_vnd": 290000
         },
         {
           "unit": "kg",
-          "package": "thùng 10kg",
-          "price_vnd": 500000
+          "package": "Quả Vừa, thùng 10kg",
+          "price_vnd": 550000
+        },
+        {
+          "unit": "kg",
+          "package": "Quả Bi (~10 quả/kg), thùng 5kg",
+          "price_vnd": 340000
+        },
+        {
+          "unit": "kg",
+          "package": "Quả Bi (~10 quả/kg), thùng 10kg",
+          "price_vnd": 650000
         }
       ],
       "stock_note": "Chỉ bán theo thùng (5kg hoặc 10kg), không bán lẻ theo kg"
